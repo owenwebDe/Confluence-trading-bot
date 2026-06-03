@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Stop-Process -Name python -Force -ErrorAction SilentlyContinue; Start-Sleep -Seconds 3; Remove-Item \"C:\\\\Users\\\\Administrator\\\\Documents\\\\copy-trading\\\\paper_trades.json\" -Force -ErrorAction SilentlyContinue; Start-ScheduledTask -TaskName \"CopyTradingBot\"; Start-Sleep -Seconds 8; netstat -an | findstr \"0.0.0.0:8080\"; $r = Invoke-RestMethod \"http://localhost:8080/api/state\" -TimeoutSec 15; Write-Host \"\"; Write-Host \"Wallets:   $\\($r.wallets.Count\\)\"; Write-Host \"Balance:   $\\($r.demo_balance_sol\\) SOL\"; Write-Host \"Positions: $\\($r.positions.Count\\)\"; Write-Host \"Trades:    $\\($r.trades.Count\\)\"; Write-Host \"Creators:  $\\($r.creators_summary.Count\\)\")"
+    ]
+  }
+}

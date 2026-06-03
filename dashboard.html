@@ -1,0 +1,1367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Confluence Trader</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:            #F0F4FF;
+  --bg-deep:       #E8EEFF;
+  --surface:       #FFFFFF;
+  --surface-raised:#FAFBFF;
+  --border:        #DDE3F5;
+  --border-light:  #EEF1FB;
+  --text:          #0C1445;
+  --text-mid:      #3A4580;
+  --text-muted:    #7B88C0;
+  --text-soft:     #A8B3D8;
+
+  --blue:          #2563EB;
+  --blue-mid:      #1D4ED8;
+  --blue-deep:     #1E3A8A;
+  --blue-light:    #DBEAFE;
+  --blue-soft:     #EFF5FF;
+
+  --success:       #059669;
+  --success-soft:  #D1FAE5;
+  --danger:        #DC2626;
+  --danger-soft:   #FEE2E2;
+  --warn:          #D97706;
+  --warn-soft:     #FEF3C7;
+
+  --shadow-xs: 0 1px 2px rgba(37,99,235,0.06);
+  --shadow-sm: 0 2px 8px rgba(37,99,235,0.08), 0 1px 2px rgba(37,99,235,0.04);
+  --shadow-md: 0 4px 16px rgba(37,99,235,0.10), 0 2px 6px rgba(37,99,235,0.06), 0 0 0 1px rgba(37,99,235,0.04);
+  --shadow-lg: 0 8px 32px rgba(37,99,235,0.14), 0 4px 12px rgba(37,99,235,0.08), 0 0 0 1px rgba(37,99,235,0.06);
+  --shadow-lift: 0 16px 48px rgba(37,99,235,0.18), 0 6px 16px rgba(37,99,235,0.10);
+
+  --radius-sm: 6px;
+  --radius:    10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+}
+
+html, body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ====================== SIDEBAR ====================== */
+.sidebar {
+  width: 248px;
+  background: linear-gradient(175deg, #0C1445 0%, #1a2a6b 60%, #1e3a8a 100%);
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 12px 20px;
+  box-shadow: 4px 0 24px rgba(12,20,69,0.18), 2px 0 8px rgba(12,20,69,0.12);
+  z-index: 10;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 8px 4px;
+  margin-bottom: 6px;
+}
+
+.brand-mark {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, #60A5FA 0%, #2563EB 50%, #1E40AF 100%);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 800;
+  font-size: 16px;
+  letter-spacing: -0.5px;
+  box-shadow: 0 4px 12px rgba(37,99,235,0.5), inset 0 1px 1px rgba(255,255,255,0.25);
+  flex-shrink: 0;
+}
+
+.brand-name {
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: -0.3px;
+  color: #fff;
+}
+
+.brand-sub {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  color: rgba(255,255,255,0.38);
+  padding: 0 8px;
+  margin-bottom: 28px;
+  font-weight: 500;
+}
+
+.divider {
+  height: 1px;
+  background: rgba(255,255,255,0.08);
+  margin: 8px 8px 10px;
+}
+
+.nav-section {
+  font-size: 9.5px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: rgba(255,255,255,0.32);
+  padding: 12px 12px 6px;
+  font-weight: 600;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  color: rgba(255,255,255,0.58);
+  font-weight: 500;
+  font-size: 13px;
+  user-select: none;
+  transition: background 0.14s, color 0.14s;
+  margin-bottom: 2px;
+}
+
+.nav-item:hover {
+  background: rgba(255,255,255,0.09);
+  color: rgba(255,255,255,0.88);
+}
+
+.nav-item.active {
+  background: linear-gradient(135deg, rgba(96,165,250,0.22) 0%, rgba(37,99,235,0.22) 100%);
+  color: #fff;
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px rgba(96,165,250,0.25), 0 2px 8px rgba(37,99,235,0.18);
+}
+
+.nav-badge {
+  display: inline-block;
+  background: var(--danger);
+  color: #fff;
+  font-size: 9.5px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 20px;
+  min-width: 18px;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  padding: 14px 10px 4px;
+  font-size: 11px;
+  color: rgba(255,255,255,0.25);
+  border-top: 1px solid rgba(255,255,255,0.08);
+  line-height: 1.7;
+}
+
+.live-indicator {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  color: rgba(255,255,255,0.40);
+  padding: 0 10px;
+  margin-bottom: 12px;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #34D399;
+  box-shadow: 0 0 6px #34D399;
+  flex-shrink: 0;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.dot.offline { background: var(--danger); box-shadow: 0 0 6px var(--danger); }
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.6; transform: scale(0.85); }
+}
+
+/* ====================== MAIN CONTENT ====================== */
+.main {
+  flex: 1;
+  padding: 32px 36px 64px;
+  max-width: 1440px;
+  overflow-x: hidden;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.page-title-group {}
+
+h1 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: var(--text);
+}
+
+.page-sub {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ts-pill {
+  font-size: 12px;
+  color: var(--text-muted);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 6px 14px;
+  border-radius: 20px;
+  box-shadow: var(--shadow-xs);
+  white-space: nowrap;
+}
+
+/* ====================== STAT CARDS ====================== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.card {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-light);
+  position: relative;
+  overflow: hidden;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-lift);
+  transform: translateY(-2px);
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, rgba(255,255,255,0.6) 0%, rgba(255,255,255,0) 60%);
+  pointer-events: none;
+}
+
+.card.accent {
+  background: linear-gradient(135deg, #1E40AF 0%, #1D4ED8 50%, #2563EB 100%);
+  border-color: transparent;
+  box-shadow: 0 8px 28px rgba(37,99,235,0.30), 0 3px 10px rgba(37,99,235,0.20), inset 0 1px 1px rgba(255,255,255,0.15);
+}
+
+.card.accent::after {
+  background: linear-gradient(135deg, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0) 55%);
+}
+
+.card.accent .card-label { color: rgba(255,255,255,0.65); }
+.card.accent .card-value { color: #fff; }
+.card.accent .card-sub   { color: rgba(255,255,255,0.55); }
+
+.card-label {
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 1.1px;
+  color: var(--text-muted);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.card-value {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+  color: var(--text);
+}
+
+.card-value span {
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 0.65;
+  letter-spacing: 0;
+}
+
+.card-sub {
+  font-size: 11.5px;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+
+.pos { color: var(--success); }
+.neg { color: var(--danger); }
+
+/* ====================== PANELS ====================== */
+.section-title {
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.3px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+  margin-top: 4px;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  margin-bottom: 24px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ====================== TABLES ====================== */
+table { width: 100%; border-collapse: collapse; }
+
+thead th {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  background: linear-gradient(180deg, var(--surface-raised) 0%, var(--bg-deep) 100%);
+  font-weight: 700;
+  text-align: left;
+  padding: 11px 18px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+tbody td {
+  padding: 11px 18px;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 13px;
+  vertical-align: middle;
+}
+
+tbody tr:last-child td { border-bottom: none; }
+
+tbody tr {
+  transition: background 0.12s;
+}
+
+tbody tr:hover {
+  background: var(--blue-soft);
+}
+
+.mono {
+  font-family: "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+  font-size: 12px;
+}
+
+.muted { color: var(--text-muted); }
+
+.mint-link {
+  font-family: "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+  font-size: 12px;
+  color: var(--blue-mid);
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(37,99,235,0.2);
+  padding-bottom: 1px;
+  transition: color 0.12s, border-color 0.12s;
+}
+
+.mint-link:hover {
+  color: var(--blue-deep);
+  border-bottom-color: var(--blue-mid);
+}
+
+.mint-link.muted-link {
+  color: var(--text-muted);
+  border-bottom-color: var(--border);
+}
+
+.mint-link.muted-link:hover {
+  color: var(--blue-mid);
+  border-bottom-color: rgba(37,99,235,0.3);
+}
+
+/* ====================== TAGS / BADGES ====================== */
+.tag {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  white-space: nowrap;
+  background: var(--blue-light);
+  color: var(--blue-mid);
+}
+
+.tag.success { background: var(--success-soft); color: var(--success); }
+.tag.danger  { background: var(--danger-soft);  color: var(--danger); }
+.tag.info    { background: var(--blue-light);    color: var(--blue-mid); }
+.tag.muted   { background: var(--bg-deep);       color: var(--text-muted); }
+
+/* ====================== EMPTY STATE ====================== */
+.empty {
+  padding: 52px 20px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+/* ====================== CONFIG GRID ====================== */
+.config-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.config-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 13px 22px;
+  font-size: 13px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.config-item:nth-last-child(-n+2) { border-bottom: none; }
+.config-key { color: var(--text-muted); font-weight: 400; }
+.config-val {
+  font-weight: 600;
+  font-family: "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+  font-size: 12px;
+  color: var(--blue-mid);
+}
+
+/* ====================== CREATOR CHIP ====================== */
+.creator-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px;
+  border-radius: 5px;
+  background: var(--bg-deep);
+  border: 1px solid var(--border);
+  font-size: 11px;
+  font-family: "SF Mono", Menlo, Consolas, monospace;
+  cursor: pointer;
+  color: var(--text-mid);
+  text-decoration: none;
+  transition: background 0.12s, border-color 0.12s, box-shadow 0.12s;
+}
+
+.creator-chip:hover {
+  background: var(--blue-light);
+  border-color: rgba(37,99,235,0.3);
+  box-shadow: 0 2px 6px rgba(37,99,235,0.10);
+}
+
+.creator-chip-stats { color: var(--text-muted); font-size: 10.5px; }
+
+.creator-chip.warn  { background: var(--danger-soft);  border-color: rgba(220,38,38,0.25); }
+.creator-chip.warn .creator-chip-stats { color: var(--danger); }
+.creator-chip.good  { background: var(--success-soft); border-color: rgba(5,150,105,0.25); }
+.creator-chip.good .creator-chip-stats { color: var(--success); }
+.creator-chip.unknown { color: var(--text-muted); font-style: italic; }
+
+/* ====================== DRAWER ====================== */
+.drawer-overlay {
+  position: fixed; inset: 0;
+  background: rgba(12,20,69,0.28);
+  backdrop-filter: blur(2px);
+  display: none;
+  z-index: 100;
+}
+
+.drawer-overlay.open { display: block; }
+
+.drawer {
+  position: fixed;
+  top: 0; right: 0; bottom: 0;
+  width: min(740px, 94vw);
+  background: var(--surface);
+  border-left: 1px solid var(--border);
+  box-shadow: -12px 0 48px rgba(12,20,69,0.14), -4px 0 16px rgba(12,20,69,0.08);
+  transform: translateX(100%);
+  transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 101;
+  display: flex;
+  flex-direction: column;
+}
+
+.drawer.open { transform: translateX(0); }
+
+.drawer-header {
+  padding: 22px 26px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  background: linear-gradient(180deg, var(--surface-raised) 0%, var(--surface) 100%);
+}
+
+.drawer-title {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  color: var(--text);
+}
+
+.drawer-sub {
+  font-size: 11.5px;
+  color: var(--text-muted);
+  margin-top: 4px;
+  font-family: "SF Mono", Menlo, Consolas, monospace;
+}
+
+.drawer-sub a { color: var(--blue-mid); text-decoration: none; }
+.drawer-sub a:hover { text-decoration: underline; }
+
+.drawer-close {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 6px 14px;
+  cursor: pointer;
+  font-size: 12.5px;
+  color: var(--text-muted);
+  font-family: inherit;
+  font-weight: 500;
+  transition: background 0.12s, color 0.12s, box-shadow 0.12s;
+  flex-shrink: 0;
+}
+
+.drawer-close:hover {
+  background: var(--blue-light);
+  color: var(--blue-mid);
+  border-color: rgba(37,99,235,0.3);
+  box-shadow: var(--shadow-xs);
+}
+
+.drawer-body {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.drawer-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.drawer-stat {
+  background: var(--surface);
+  padding: 16px 18px;
+}
+
+.drawer-stat-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.drawer-stat-value {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin-top: 6px;
+  color: var(--text);
+}
+
+/* ====================== VIEWS ====================== */
+.view { display: none; }
+.view.active { display: block; }
+
+/* ====================== RESPONSIVE ====================== */
+@media (max-width: 1100px) {
+  .cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 880px) {
+  .sidebar { width: 56px; padding: 16px 8px; }
+  .brand-name, .brand-sub, .nav-section, .sidebar-footer,
+  .live-indicator span, .nav-item span:first-child { display: none; }
+  .nav-item { justify-content: center; padding: 10px; }
+  .main { padding: 20px 16px 48px; }
+}
+</style>
+</head>
+<body>
+
+<aside class="sidebar">
+  <div class="brand">
+    <div class="brand-mark">CT</div>
+    <div class="brand-name">Confluence</div>
+  </div>
+  <div class="brand-sub">Paper Trader</div>
+
+  <div class="nav-section">Workspace</div>
+  <div class="nav-item active" data-view="overview"><span>Overview</span></div>
+  <div class="nav-item" data-view="positions"><span>Open Positions</span></div>
+  <div class="nav-item" data-view="trades"><span>Trade History</span></div>
+
+  <div class="divider"></div>
+  <div class="nav-section">Signals</div>
+  <div class="nav-item" data-view="wallets"><span>Wallet Activity</span></div>
+  <div class="nav-item" data-view="pending"><span>Pending Confluence</span></div>
+
+  <div class="divider"></div>
+  <div class="nav-section">Intelligence</div>
+  <div class="nav-item" data-view="creators">
+    <span>Creators</span>
+    <span class="nav-badge" id="badge-creators" hidden>0</span>
+  </div>
+  <div class="nav-item" data-view="leaderboard">
+    <span>Leaderboard</span>
+    <span class="nav-badge" id="badge-leaderboard" hidden>0</span>
+  </div>
+  <div class="nav-item" data-view="launches">
+    <span>New Launches</span>
+    <span class="nav-badge" id="badge-launches" hidden>0</span>
+  </div>
+
+  <div class="divider"></div>
+  <div class="nav-section">System</div>
+  <div class="nav-item" data-view="settings"><span>Configuration</span></div>
+
+  <div class="live-indicator" style="margin-top:auto; padding-top:16px;">
+    <div class="dot" id="status-dot"></div>
+    <span id="status-text">Live</span>
+  </div>
+  <div class="sidebar-footer">Auto-refreshes every 3s</div>
+</aside>
+
+<main class="main">
+  <div class="page-header">
+    <div class="page-title-group">
+      <h1 id="page-title">Overview</h1>
+      <div class="page-sub" id="page-sub">Monitoring 10 wallets for confluence signals</div>
+    </div>
+    <div class="header-right">
+      <div class="ts-pill" id="last-update">Updated just now</div>
+    </div>
+  </div>
+
+  <!-- OVERVIEW -->
+  <div class="view active" id="view-overview">
+    <div class="cards" id="cards"></div>
+    <div class="section-title">Pending Confluence</div>
+    <div class="panel" id="pending-panel-overview"></div>
+    <div class="section-title">Latest Wallet Buys</div>
+    <div class="panel" id="overview-feed"></div>
+    <div class="section-title">Recent Trades</div>
+    <div class="panel" id="recent-trades"></div>
+  </div>
+
+  <!-- POSITIONS -->
+  <div class="view" id="view-positions">
+    <div class="panel" id="positions-panel"></div>
+  </div>
+
+  <!-- TRADES -->
+  <div class="view" id="view-trades">
+    <div class="panel" id="trades-panel"></div>
+  </div>
+
+  <!-- WALLETS -->
+  <div class="view" id="view-wallets">
+    <div class="panel" id="wallets-panel"></div>
+    <div class="section-title" style="margin-top:24px;">Latest Detected Buys</div>
+    <div class="panel" id="wallet-feed-panel"></div>
+  </div>
+
+  <!-- PENDING -->
+  <div class="view" id="view-pending">
+    <div class="panel" id="pending-panel-full"></div>
+    <div class="panel" id="skipped-panel" style="margin-top:24px"></div>
+  </div>
+
+  <!-- CREATORS -->
+  <div class="view" id="view-creators">
+    <div class="panel" id="creators-panel"></div>
+  </div>
+
+  <!-- LEADERBOARD -->
+  <div class="view" id="view-leaderboard">
+    <div class="panel" id="leaderboard-panel"></div>
+  </div>
+
+  <!-- LAUNCHES -->
+  <div class="view" id="view-launches">
+    <div class="panel" id="launches-panel"></div>
+  </div>
+
+  <!-- SETTINGS -->
+  <div class="view" id="view-settings">
+    <div class="panel" id="config-panel"></div>
+  </div>
+</main>
+
+<div class="drawer-overlay" id="drawer-overlay"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer-header">
+    <div>
+      <div class="drawer-title" id="drawer-title">Creator</div>
+      <div class="drawer-sub" id="drawer-sub"></div>
+    </div>
+    <button class="drawer-close" id="drawer-close">Close</button>
+  </div>
+  <div class="drawer-body" id="drawer-body"></div>
+</aside>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const PAGE_SUBS = {
+  overview:  "Monitoring 10 wallets for confluence signals",
+  positions: "Currently open paper positions",
+  trades:    "Full history of all simulated trades",
+  wallets:   "Wallet activity and recent buy events",
+  pending:   "Tokens approaching confluence threshold",
+  creators:  "Pump.fun creators associated with tracked buys",
+  leaderboard: "Top creators ranked by consistent ATH performance",
+  launches:  "New token launches from tracked creators",
+  settings:  "Strategy and simulation parameters",
+};
+const TITLES = {
+  overview: "Overview", positions: "Open Positions", trades: "Trade History",
+  wallets: "Wallet Activity", pending: "Pending Confluence",
+  creators: "Creators", leaderboard: "Leaderboard",
+  launches: "New Launches", settings: "Configuration",
+};
+
+const seenLaunchIds = new Set();
+let unseenLaunches = 0;
+let unseenCreators = 0;
+let lastKnownCreatorAddrs = new Set();
+let lastWalletCount = 10;
+
+document.querySelectorAll(".nav-item").forEach(el => {
+  el.addEventListener("click", () => {
+    document.querySelectorAll(".nav-item").forEach(n => n.classList.remove("active"));
+    document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+    el.classList.add("active");
+    const view = el.dataset.view;
+    $("#view-" + view).classList.add("active");
+    $("#page-title").textContent = TITLES[view] || "Overview";
+    $("#page-sub").textContent = (PAGE_SUBS[view] || "").replace("10 wallets", (lastWalletCount || 10) + " wallets");
+    if (view === "launches") { unseenLaunches = 0; updateBadges(); }
+    if (view === "creators") { unseenCreators = 0; updateBadges(); }
+  });
+});
+
+function updateBadges() {
+  const lb = $("#badge-launches");
+  if (unseenLaunches > 0) { lb.hidden = false; lb.textContent = unseenLaunches; } else { lb.hidden = true; }
+  const cb = $("#badge-creators");
+  if (unseenCreators > 0) { cb.hidden = false; cb.textContent = unseenCreators; } else { cb.hidden = true; }
+}
+
+function fmt(n, d = 4) { return Number(n).toFixed(d); }
+function fmtUsd(n) {
+  const v = Number(n);
+  if (!isFinite(v)) return "-";
+  if (v >= 1)       return "$" + v.toFixed(2);
+  if (v >= 0.01)    return "$" + v.toFixed(4);
+  if (v >= 0.0001)  return "$" + v.toFixed(6);
+  return "$" + v.toFixed(8);
+}
+function fmtAge(seconds) {
+  const s = Math.floor(seconds);
+  if (s < 60)    return s + "s";
+  if (s < 3600)  return Math.floor(s/60) + "m";
+  if (s < 86400) return Math.floor(s/3600) + "h " + Math.floor((s%3600)/60) + "m";
+  return Math.floor(s/86400) + "d";
+}
+function shortMint(m) { return m ? m.slice(0,4) + "..." + m.slice(-4) : ""; }
+function fmtTime(s) { return s ? s.replace("T", " ") : "-"; }
+function dexUrl(mint) { return "https://dexscreener.com/solana/" + mint; }
+function solscanUrl(addr) { return "https://solscan.io/account/" + addr; }
+
+function mintLink(mint, opts = {}) {
+  if (!mint) return '<span class="muted">-</span>';
+  const cls = "mint-link" + (opts.muted ? " muted-link" : "");
+  return `<a class="${cls}" href="${dexUrl(mint)}" target="_blank" rel="noopener noreferrer" title="${mint}">${shortMint(mint)}</a>`;
+}
+
+function creatorChip(c) {
+  if (!c || !c.address) return '<span class="creator-chip unknown">pending</span>';
+  if (!c.stats) {
+    return `<span class="creator-chip" data-creator="${c.address}" onclick="openCreator('${c.address}')">${shortMint(c.address)}</span>`;
+  }
+  const total = c.stats.total || 0;
+  const grad  = c.stats.graduated || 0;
+  let cls = "";
+  if (total >= 5 && grad === 0) cls = "warn";
+  else if (grad >= 2) cls = "good";
+  return `<a href="javascript:void(0)" class="creator-chip ${cls}" onclick="openCreator('${c.address}')" title="${c.address}">
+    <span>${shortMint(c.address)}</span>
+    <span class="creator-chip-stats">${grad}/${total}</span>
+  </a>`;
+}
+
+function fmtMcapUsd(v) {
+  if (!v && v !== 0) return "-";
+  if (v >= 1_000_000) return "$" + (v/1_000_000).toFixed(2) + "M";
+  if (v >= 1_000)     return "$" + (v/1_000).toFixed(1) + "k";
+  return "$" + v.toFixed(0);
+}
+function fmtTimestamp(ms) {
+  if (!ms) return "-";
+  const d = new Date(Number(ms));
+  if (isNaN(d.getTime())) return "-";
+  const ago = (Date.now() - d.getTime()) / 1000;
+  if (ago < 60)    return Math.floor(ago) + "s ago";
+  if (ago < 3600)  return Math.floor(ago/60) + "m ago";
+  if (ago < 86400) return Math.floor(ago/3600) + "h ago";
+  return Math.floor(ago/86400) + "d ago";
+}
+function fmtUnixTs(s) {
+  if (!s) return "-";
+  const d = new Date(Number(s) * 1000);
+  return isNaN(d.getTime()) ? "-" : fmtTimestamp(d.getTime());
+}
+
+function calcUnrealized(state) {
+  let total = 0;
+  for (const p of state.positions) {
+    if (p.last_price && p.entry_price) {
+      const mult = p.last_price / p.entry_price;
+      const remainingSol = p.sol_spent * p.remaining_pct;
+      const expected = remainingSol * mult * (1 - state.config.sell_slippage_pct);
+      total += expected - remainingSol;
+    }
+  }
+  return total;
+}
+
+function actionTag(action) {
+  if (action === "BUY")           return '<span class="tag info">Buy</span>';
+  if (action === "STOP_LOSS")     return '<span class="tag danger">Stop Loss</span>';
+  if (action === "TIMEOUT")       return '<span class="tag muted">Timeout</span>';
+  if (action === "MANUAL_CLOSE")  return '<span class="tag warn">Manual Close</span>';
+  if (action === "TP_CLEANUP")    return '<span class="tag muted">Cleanup (legacy)</span>';
+  if (action.startsWith("TP_"))   return `<span class="tag success">TP ${action.slice(3)}</span>`;
+  return `<span class="tag">${action}</span>`;
+}
+
+async function closePosition(mint, symbol) {
+  if (!confirm(`Close position on ${symbol || mint.slice(0,8)} at current market price?`)) return;
+  try {
+    const r = await fetch("/api/positions/" + mint + "/close", { method: "POST" });
+    const j = await r.json();
+    if (!j.ok) { alert("Close failed: " + (j.error || "unknown")); return; }
+    // The 3-second auto-refresh will pick up the change; nothing else to do.
+  } catch (e) {
+    alert("Close failed: " + e.message);
+  }
+}
+
+function render(state) {
+  $("#last-update").textContent = "Updated " + new Date().toLocaleTimeString();
+
+  lastWalletCount = (state.wallets || []).length || lastWalletCount;
+  const activeView = $(".nav-item.active").dataset.view;
+  $("#page-sub").textContent = (PAGE_SUBS[activeView] || "").replace("10 wallets", lastWalletCount + " wallets");
+
+  const exits      = state.trades.filter(t => t.action !== "BUY");
+  const realized   = exits.reduce((s, t) => s + (t.pnl_sol || 0), 0);
+  const unrealized = calcUnrealized(state);
+  const buys       = state.trades.filter(t => t.action === "BUY");
+
+  $("#cards").innerHTML = `
+    <div class="card accent">
+      <div class="card-label">Demo Balance</div>
+      <div class="card-value">${fmt(state.demo_balance_sol, 3)} <span>SOL</span></div>
+      <div class="card-sub">Started at ${fmt(state.start_balance_sol, 1)} SOL</div>
+    </div>
+    <div class="card">
+      <div class="card-label">Realized PnL</div>
+      <div class="card-value ${realized >= 0 ? "pos" : "neg"}">${realized >= 0 ? "+" : ""}${fmt(realized, 4)} <span>SOL</span></div>
+      <div class="card-sub">${exits.length} closed position${exits.length !== 1 ? "s" : ""}</div>
+    </div>
+    <div class="card">
+      <div class="card-label">Unrealized PnL</div>
+      <div class="card-value ${unrealized >= 0 ? "pos" : "neg"}">${unrealized >= 0 ? "+" : ""}${fmt(unrealized, 4)} <span>SOL</span></div>
+      <div class="card-sub">${state.positions.length} open position${state.positions.length !== 1 ? "s" : ""}</div>
+    </div>
+    <div class="card">
+      <div class="card-label">Capacity</div>
+      <div class="card-value">${state.positions.length} <span>/ ${state.config.max_open_positions}</span></div>
+      <div class="card-sub">${buys.length} total entr${buys.length !== 1 ? "ies" : "y"}</div>
+    </div>
+  `;
+
+  renderPending("#pending-panel-overview", state.pending_confluence, true);
+  renderPending("#pending-panel-full", state.pending_confluence, false);
+  renderSkipped("#skipped-panel", state.skipped_trades || []);
+  renderTrades("#recent-trades", state.trades.slice(-10).reverse());
+  renderPositions("#positions-panel", state.positions, state.config);
+  renderTrades("#trades-panel", [...state.trades].reverse());
+  renderWalletSummary("#wallets-panel", state.wallets || [], state.wallet_activity || []);
+  renderWalletFeed("#wallet-feed-panel", state.wallet_activity || []);
+  renderWalletFeed("#overview-feed", (state.wallet_activity || []).slice(-10));
+  renderCreators("#creators-panel", state.creators_summary || []);
+  renderLeaderboard("#leaderboard-panel", state.creators_summary || []);
+  renderLaunches("#launches-panel", state.new_launches || []);
+
+  const isCreatorsView = $(".nav-item.active").dataset.view === "creators";
+  const isLaunchesView = $(".nav-item.active").dataset.view === "launches";
+  for (const c of (state.creators_summary || [])) {
+    if (!lastKnownCreatorAddrs.has(c.address)) {
+      lastKnownCreatorAddrs.add(c.address);
+      if (!isCreatorsView && lastKnownCreatorAddrs.size > 1) unseenCreators++;
+    }
+  }
+  for (const l of (state.new_launches || [])) {
+    const id = (l.creator || "") + "::" + (l.mint || "");
+    if (!seenLaunchIds.has(id)) {
+      seenLaunchIds.add(id);
+      if (!isLaunchesView && seenLaunchIds.size > 1) unseenLaunches++;
+    }
+  }
+  updateBadges();
+  renderConfig("#config-panel", state.config);
+}
+
+function renderPending(sel, pending, compact) {
+  if (!pending || !pending.length) {
+    $(sel).innerHTML = `<div class="empty">No buys detected in the confluence window.</div>`;
+    return;
+  }
+  const sorted = [...pending].sort((a, b) => b.count - a.count);
+  const rows = sorted.map(p => `
+    <tr>
+      <td>${mintLink(p.mint)}</td>
+      <td><span class="tag">${p.count} wallet${p.count > 1 ? "s" : ""}</span></td>
+      <td>${p.wallets.join(", ")}</td>
+      <td>${creatorChip(p.creator)}</td>
+      <td class="muted">${fmtAge(p.age_seconds)} ago</td>
+    </tr>
+  `).join("");
+  $(sel).innerHTML = `<table>
+    <thead><tr><th>Token</th><th>Confluence</th><th>Wallets</th><th>Creator</th><th>First Seen</th></tr></thead>
+    <tbody>${rows}</tbody>
+  </table>`;
+}
+
+function renderSkipped(sel, skipped) {
+  if (!skipped || !skipped.length) {
+    $(sel).innerHTML = `<div class="empty">No confluence-triggered buys have been skipped.</div>`;
+    return;
+  }
+  const reasonLabels = {
+    no_dex_data:   '<span class="tag warn">No DexScreener pair</span>',
+    low_liquidity: '<span class="tag warn">Liquidity too low</span>',
+    max_positions: '<span class="tag muted">Max positions reached</span>',
+    low_balance:   '<span class="tag muted">Demo balance too low</span>',
+    smart_only:    '<span class="tag warn">Smart-only confluence (no original)</span>',
+  };
+  const rows = [...skipped].reverse().map(s => `
+    <tr>
+      <td class="muted">${fmtTime(s.time)}</td>
+      <td>${mintLink(s.mint)}</td>
+      <td>${(s.wallets || []).join(", ")}</td>
+      <td>${reasonLabels[s.reason] || s.reason}</td>
+      <td class="muted">${s.detail || ""}</td>
+    </tr>
+  `).join("");
+  $(sel).innerHTML = `
+    <h3 style="margin:0 0 12px 0; font-size:14px; color:var(--muted)">Skipped buys</h3>
+    <table>
+      <thead><tr><th>Time</th><th>Token</th><th>Wallets</th><th>Reason</th><th>Detail</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>`;
+}
+
+function renderTrades(sel, trades) {
+  if (!trades.length) {
+    $(sel).innerHTML = `<div class="empty">No trades recorded yet.</div>`;
+    return;
+  }
+  const rows = trades.map(t => {
+    const pnl = (t.pnl_sol !== undefined && t.pnl_sol !== null)
+      ? `<span class="${t.pnl_sol >= 0 ? "pos" : "neg"}">${t.pnl_sol >= 0 ? "+" : ""}${fmt(t.pnl_sol, 4)}</span>`
+      : '<span class="muted">-</span>';
+    let priceCell = "-";
+    if (t.action === "BUY") priceCell = fmtUsd(t.price_filled || t.price_quoted);
+    else if (t.multiplier)  priceCell = `${t.multiplier.toFixed(2)}x`;
+    return `<tr>
+      <td class="muted">${fmtTime(t.time)}</td>
+      <td>${actionTag(t.action)}</td>
+      <td><strong>${t.symbol || "-"}</strong></td>
+      <td>${mintLink(t.mint, { muted: true })}</td>
+      <td>${creatorChip(t.creator)}</td>
+      <td>${priceCell}</td>
+      <td>${pnl}</td>
+    </tr>`;
+  }).join("");
+  $(sel).innerHTML = `<table>
+    <thead><tr><th>Time</th><th>Action</th><th>Symbol</th><th>Mint</th><th>Creator</th><th>Price / Mult</th><th>PnL (SOL)</th></tr></thead>
+    <tbody>${rows}</tbody>
+  </table>`;
+}
+
+function renderPositions(sel, positions, config) {
+  if (!positions.length) {
+    $(sel).innerHTML = `<div class="empty">No open positions.</div>`;
+    return;
+  }
+  const rows = positions.map(p => {
+    const lp   = p.last_price;
+    const mult = lp ? (lp / p.entry_price) : null;
+    const multClass = mult >= 1 ? "pos" : "neg";
+    const remainingSol = p.sol_spent * p.remaining_pct;
+    const unreal = mult ? (remainingSol * mult * (1 - config.sell_slippage_pct) - remainingSol) : null;
+    return `<tr>
+      <td><strong>${p.symbol || "?"}</strong><br>${mintLink(p.mint, { muted: true })}</td>
+      <td>${creatorChip(p.creator)}</td>
+      <td>${fmtUsd(p.entry_price)}</td>
+      <td>${lp ? fmtUsd(lp) : '<span class="muted">pending</span>'}</td>
+      <td>${mult ? `<span class="${multClass}">${mult.toFixed(2)}x</span>` : '<span class="muted">-</span>'}</td>
+      <td>${(p.remaining_pct * 100).toFixed(0)}%</td>
+      <td>${p.tp_hit && p.tp_hit.length ? p.tp_hit.map(x => x + "x").join(", ") : '<span class="muted">-</span>'}</td>
+      <td class="muted">${fmtAge(p.age_seconds)}</td>
+      <td>${unreal !== null ? `<span class="${unreal >= 0 ? "pos" : "neg"}">${unreal >= 0 ? "+" : ""}${fmt(unreal, 4)}</span>` : '<span class="muted">-</span>'}</td>
+      <td class="muted" style="font-size:11px">${(p.triggers || []).join(", ")}</td>
+      <td><button onclick="closePosition('${p.mint}', '${(p.symbol || '').replace(/'/g, '')}')" style="padding:4px 10px; background:var(--danger); color:#fff; border:none; border-radius:6px; cursor:pointer; font-size:11px; font-weight:600">Close</button></td>
+    </tr>`;
+  }).join("");
+  $(sel).innerHTML = `<table>
+    <thead><tr>
+      <th>Token</th><th>Creator</th><th>Entry</th><th>Last</th><th>Mult</th>
+      <th>Remaining</th><th>TP Hit</th><th>Age</th><th>Unrealized</th><th>Triggers</th><th></th>
+    </tr></thead>
+    <tbody>${rows}</tbody>
+  </table>`;
+}
+
+function renderWalletSummary(sel, wallets, activity) {
+  const counts = {};
+  const latest = {};
+  for (const w of wallets) { counts[w] = 0; latest[w] = null; }
+  for (const a of activity) {
+    if (counts[a.wallet] === undefined) counts[a.wallet] = 0;
+    counts[a.wallet]++;
+    latest[a.wallet] = a;
+  }
+  const names = Object.keys(counts).sort();
+  if (!names.length) {
+    $(sel).innerHTML = `<div class="empty">No wallets configured.</div>`;
+    return;
+  }
+  const rows = names.map(n => {
+    const a = latest[n];
+    return `<tr>
+      <td><strong>${n}</strong></td>
+      <td>${counts[n]}</td>
+      <td>${a ? mintLink(a.mint) : '<span class="muted">no activity yet</span>'}</td>
+      <td class="muted">${a ? fmtTime(a.time) : "-"}</td>
+    </tr>`;
+  }).join("");
+  $(sel).innerHTML = `<table>
+    <thead><tr><th>Wallet</th><th>Detected Buys</th><th>Most Recent Token</th><th>Last Seen</th></tr></thead>
+    <tbody>${rows}</tbody>
+  </table>`;
+}
+
+function renderWalletFeed(sel, activity) {
+  if (!activity.length) {
+    $(sel).innerHTML = `<div class="empty">No detected buys yet.</div>`;
+    return;
+  }
+  const rows = [...activity].reverse().slice(0, 50).map(a => `
+    <tr>
+      <td class="muted">${fmtTime(a.time)}</td>
+      <td><strong>${a.wallet}</strong></td>
+      <td>${mintLink(a.mint)}</td>
+      <td>${creatorChip(a.creator)}</td>
+    </tr>
+  `).join("");
+  $(sel).innerHTML = `<table>
+    <thead><tr><th>Time</th><th>Wallet</th><th>Token</th><th>Creator</th></tr></thead>
+    <tbody>${rows}</tbody>
+  </table>`;
+}
+
+function renderConfig(sel, c) {
+  const tpDesc = (c.tp_levels || []).map(tp =>
+    `${tp.mult}x → sell ${(tp.sell_pct * 100).toFixed(0)}%`
+  ).join(", ") || "none";
+  const slDesc = c.stop_loss_enabled
+    ? `${c.stop_loss_drawdown_pct.toFixed(0)}% drawdown`
+    : `<span class="muted">disabled</span>`;
+  const items = [
+    ["Wallets watched",         c.wallets_count],
+    ["Confluence threshold",    `${c.confluence_threshold} wallets / ${c.confluence_window_s}s`],
+    ["Position size",           `${c.position_size_sol} SOL`],
+    ["Max open positions",      c.max_open_positions],
+    ["Take profit",             tpDesc],
+    ["Stop loss",               slDesc],
+    ["Buy slippage",            `${(c.buy_slippage_pct * 100).toFixed(1)}%`],
+    ["Sell slippage",           `${(c.sell_slippage_pct * 100).toFixed(1)}%`],
+    ["Simulated entry latency", `${c.sim_latency_s}s`],
+    ["Min liquidity at entry",  `$${Number(c.min_liq_usd).toLocaleString()}`],
+    ["Max hold duration",       `${c.max_hold_hours}h`],
+  ];
+  $(sel).innerHTML = `<div class="config-grid">${
+    items.map(([k, v]) => `
+      <div class="config-item">
+        <span class="config-key">${k}</span>
+        <span class="config-val">${v}</span>
+      </div>
+    `).join("")
+  }</div>`;
+}
+
+function renderCreators(sel, creators) {
+  if (!creators || !creators.length) {
+    $(sel).innerHTML = `<div class="empty">No creators tracked yet. Detection happens automatically when a watched wallet buys a Pump.fun token.</div>`;
+    return;
+  }
+  const sorted = [...creators].sort((a, b) =>
+    (b.last_launch_timestamp || 0) - (a.last_launch_timestamp || 0)
+  );
+  const rows = sorted.map(c => {
+    const s = c.stats || {};
+    const total  = s.total || 0;
+    const grad   = s.graduated || 0;
+    const dust   = s.dust || 0;
+    const active = s.active || 0;
+    const rate   = total ? ((grad / total) * 100).toFixed(1) + "%" : "-";
+    let scoreClass = "";
+    if (total >= 5 && grad === 0) scoreClass = "danger";
+    else if (grad >= 2) scoreClass = "success";
+    return `<tr style="cursor:pointer" onclick="openCreator('${c.address}')">
+      <td><span class="mono">${shortMint(c.address)}</span></td>
+      <td>${total}</td>
+      <td><span class="tag ${scoreClass}">${grad} grad</span></td>
+      <td>${dust} dust</td>
+      <td>${active} active</td>
+      <td>${rate}</td>
+      <td class="muted">${fmtUnixTs(c.last_launch_timestamp / 1000)}</td>
+      <td class="muted">${fmtTimestamp((c.last_polled || 0) * 1000)}</td>
+    </tr>`;
+  }).join("");
+  $(sel).innerHTML = `<table>
+    <thead><tr>
+      <th>Creator</th><th>Total</th><th>Graduated</th><th>Dust</th><th>Active</th>
+      <th>Grad Rate</th><th>Last Launch</th><th>Last Polled</th>
+    </tr></thead>
+    <tbody>${rows}</tbody>
+  </table>`;
+}
+
+function renderLeaderboard(sel, creators) {
+  const ranked = (creators || [])
+    .filter(c => c.score && c.score.score > 0)
+    .sort((a, b) => b.score.score - a.score.score);
+  if (!ranked.length) {
+    $(sel).innerHTML = `<div class="empty">No creators qualify yet. A creator needs at least 3 tokens with ATH ≥ $5K to appear on the leaderboard.</div>`;
+    return;
+  }
+  const rows = ranked.map((c, i) => {
+    const sc = c.score;
+    const grad = (c.stats || {}).graduated || 0;
+    const total = (c.stats || {}).total || 0;
+    const rank = i + 1;
+    const medal = rank === 1 ? "1st" : rank === 2 ? "2nd" : rank === 3 ? "3rd" : `#${rank}`;
+    return `<tr style="cursor:pointer" onclick="openCreator('${c.address}')">
+      <td><strong>${medal}</strong></td>
+      <td><span class="mono">${shortMint(c.address)}</span></td>
+      <td><strong>${sc.score.toFixed(1)}</strong></td>
+      <td>${sc.qualifying} / ${total}</td>
+      <td><span class="pos"><strong>${fmtMcapUsd(sc.best_ath)}</strong></span></td>
+      <td>${fmtMcapUsd(sc.avg_ath)}</td>
+      <td>${grad} grad</td>
+    </tr>`;
+  }).join("");
+  $(sel).innerHTML = `<table>
+    <thead><tr>
+      <th>Rank</th><th>Creator</th><th>Score</th>
+      <th>Qualifying / Total</th><th>Best ATH</th><th>Avg ATH</th><th>Graduated</th>
+    </tr></thead>
+    <tbody>${rows}</tbody>
+  </table>`;
+}
+
+function renderLaunches(sel, launches) {
+  if (!launches || !launches.length) {
+    $(sel).innerHTML = `<div class="empty">No new launches from leaderboard creators yet. New launches only show up when the creator has 3+ qualifying tokens.</div>`;
+    return;
+  }
+  const rows = [...launches].reverse().map(l => {
+    const sc = l.creator_score || {};
+    const rank = l.creator_rank;
+    const rankClass = rank === 1 ? "success" : rank <= 3 ? "success" : rank <= 10 ? "" : "muted";
+    return `<tr>
+      <td><span class="tag ${rankClass}"><strong>#${rank || "?"}</strong></span></td>
+      <td class="muted">${fmtTime(l.time)}</td>
+      <td>
+        <a href="javascript:void(0)" class="creator-chip" onclick="openCreator('${l.creator}')">${shortMint(l.creator)}</a>
+        <span class="muted" style="margin-left:6px; font-size:11px">score ${(sc.score || 0).toFixed(1)}</span>
+      </td>
+      <td><strong>${l.symbol || "?"}</strong> <span class="muted">${l.name || ""}</span></td>
+      <td>${mintLink(l.mint)}</td>
+      <td>${fmtMcapUsd(l.usd_market_cap)}</td>
+      <td class="muted">${fmtMcapUsd(sc.best_ath || 0)}</td>
+    </tr>`;
+  }).join("");
+  $(sel).innerHTML = `<table>
+    <thead><tr><th>Rank</th><th>Detected</th><th>Creator</th><th>Symbol</th><th>Mint</th><th>MCap at Detection</th><th>Creator's Best ATH</th></tr></thead>
+    <tbody>${rows}</tbody>
+  </table>`;
+}
+
+async function openCreator(addr) {
+  $("#drawer-overlay").classList.add("open");
+  $("#drawer").classList.add("open");
+  $("#drawer-title").textContent = "Creator " + shortMint(addr);
+  $("#drawer-sub").innerHTML = `<a href="${solscanUrl(addr)}" target="_blank" rel="noopener noreferrer">${addr}</a>`;
+  $("#drawer-body").innerHTML = `<div class="empty">Loading...</div>`;
+  try {
+    const r = await fetch("/api/creator/" + addr, { cache: "no-store" });
+    if (!r.ok) {
+      $("#drawer-body").innerHTML = `<div class="empty">Creator not yet known. Will appear once their first watched-wallet trade is processed.</div>`;
+      return;
+    }
+    renderCreatorDetail(await r.json());
+  } catch (e) {
+    $("#drawer-body").innerHTML = `<div class="empty">Could not load creator details.</div>`;
+  }
+}
+
+function closeCreator() {
+  $("#drawer-overlay").classList.remove("open");
+  $("#drawer").classList.remove("open");
+}
+$("#drawer-close").addEventListener("click", closeCreator);
+$("#drawer-overlay").addEventListener("click", closeCreator);
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeCreator(); });
+
+function renderCreatorDetail(d) {
+  const s = d.stats || {};
+  const sortedCoins = (d.coins || []).slice().sort(
+    (a, b) => (b.ath_usd || b.usd_market_cap || 0) - (a.ath_usd || a.usd_market_cap || 0)
+  );
+  const coinRows = sortedCoins.map(c => {
+    let statusTag;
+    if (c.complete) statusTag = '<span class="tag success">Graduated</span>';
+    else if ((c.usd_market_cap || 0) < 5000) statusTag = '<span class="tag muted">Dust</span>';
+    else statusTag = '<span class="tag">Active</span>';
+    const ath = c.ath_usd || c.usd_market_cap || 0;
+    const athCls = ath >= 69000 ? "pos" : "";
+    return `<tr>
+      <td><strong>${c.symbol || "?"}</strong><br><span class="muted" style="font-size:11px">${c.name || ""}</span></td>
+      <td>${mintLink(c.mint, { muted: true })}</td>
+      <td>${fmtMcapUsd(c.usd_market_cap)}</td>
+      <td class="${athCls}"><strong>${fmtMcapUsd(ath)}</strong></td>
+      <td>${statusTag}</td>
+      <td class="muted">${fmtUnixTs((c.created_timestamp || 0) / 1000)}</td>
+    </tr>`;
+  }).join("");
+
+  const maxAth = sortedCoins.length ? Math.max(...sortedCoins.map(c => c.ath_usd || c.usd_market_cap || 0)) : 0;
+
+  const noData = (!d.stats || !d.stats.total) && (!d.coins || !d.coins.length);
+  if (noData) {
+    $("#drawer-body").innerHTML = `<div class="empty" style="padding:40px 0">Creator data is still loading — check back in 30 seconds.</div>`;
+    return;
+  }
+  $("#drawer-body").innerHTML = `
+    <div class="drawer-stats">
+      <div class="drawer-stat">
+        <div class="drawer-stat-label">Total Deployed</div>
+        <div class="drawer-stat-value">${s.total || 0}</div>
+      </div>
+      <div class="drawer-stat">
+        <div class="drawer-stat-label">Graduated</div>
+        <div class="drawer-stat-value pos">${s.graduated || 0}</div>
+      </div>
+      <div class="drawer-stat">
+        <div class="drawer-stat-label">Best ATH</div>
+        <div class="drawer-stat-value ${maxAth >= 69000 ? "pos" : ""}">${fmtMcapUsd(maxAth)}</div>
+      </div>
+      <div class="drawer-stat">
+        <div class="drawer-stat-label">Grad Rate</div>
+        <div class="drawer-stat-value">${s.total ? ((s.graduated/s.total)*100).toFixed(1) + "%" : "-"}</div>
+      </div>
+    </div>
+    <table>
+      <thead><tr><th>Symbol / Name</th><th>Mint</th><th>MCap Now</th><th>ATH</th><th>Status</th><th>Created</th></tr></thead>
+      <tbody>${coinRows || `<tr><td colspan="6"><div class="empty">No pump.fun tokens found for this creator.</div></td></tr>`}</tbody>
+    </table>
+  `;
+}
+
+let offline = false;
+async function tick() {
+  try {
+    const r = await fetch("/api/state", { cache: "no-store" });
+    if (!r.ok) throw new Error("bad status");
+    const state = await r.json();
+    render(state);
+    if (offline) {
+      const dot = $("#status-dot");
+      dot.classList.remove("offline");
+      $("#status-text").textContent = "Live";
+      offline = false;
+    }
+  } catch (e) {
+    if (!offline) {
+      const dot = $("#status-dot");
+      dot.classList.add("offline");
+      $("#status-text").textContent = "Disconnected";
+      offline = true;
+    }
+  }
+}
+
+tick();
+setInterval(tick, 3000);
+</script>
+</body>
+</html>

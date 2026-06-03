@@ -1,0 +1,2526 @@
+{
+  "demo_balance_end": 9.356246407482468,
+  "open_positions": {
+    "5XhQW6WgQkDa3SZvJ9TMT8JQJBjHdSucnajbcHLWpump": {
+      "symbol": "ISLAND",
+      "entry_price": 2.7541500000000004e-05,
+      "quote_at_entry": 2.623e-05,
+      "sol_spent": 0.1,
+      "remaining_pct": 0.0,
+      "tp_hit": [],
+      "entry_time": 1777999678.605027,
+      "triggers": [
+        "Cupsey",
+        "Trenchman",
+        "Betman"
+      ],
+      "last_price": 1.925e-06,
+      "last_check_time": 1778507553.781763
+    }
+  },
+  "trades": [
+    {
+      "time": "2026-05-05T11:07:33",
+      "action": "BUY",
+      "mint": "24RvCxgUvuK1xHpMsQwCGJBX3iWYjJe9CcAzaa2ypump",
+      "symbol": "000660",
+      "price_quoted": 2.6421166904869482e-05,
+      "price_filled": 2.7742225250112958e-05,
+      "liquidity_usd": 5949.882079639559,
+      "wallets": [
+        "Silver",
+        "Fashr"
+      ],
+      "demo_balance_after": 9.9
+    },
+    {
+      "time": "2026-05-05T12:10:36",
+      "action": "BUY",
+      "mint": "8UoaboY4745U4kiUPw1qFDDgAmfhbcQFuLVkqnVapump",
+      "symbol": "FREEMAN",
+      "price_quoted": 3.174725813147386e-05,
+      "price_filled": 3.333462103804755e-05,
+      "liquidity_usd": 6768.91184815055,
+      "wallets": [
+        "Silver",
+        "Fashr"
+      ],
+      "demo_balance_after": 9.8
+    },
+    {
+      "time": "2026-05-05T12:57:48",
+      "action": "BUY",
+      "mint": "9NMpXjw3jGpqxp4DsbxQy1WdzScWjSYssSoeqTWzpump",
+      "symbol": "Sakura",
+      "price_quoted": 3.165e-05,
+      "price_filled": 3.32325e-05,
+      "liquidity_usd": 13882.29,
+      "wallets": [
+        "Jijo",
+        "Matt"
+      ],
+      "demo_balance_after": 9.700000000000001
+    },
+    {
+      "time": "2026-05-05T12:57:54",
+      "action": "TP_1.2x",
+      "mint": "9NMpXjw3jGpqxp4DsbxQy1WdzScWjSYssSoeqTWzpump",
+      "symbol": "Sakura",
+      "multiplier": 1.28338223124953,
+      "pct_sold": 1.0,
+      "sol_back": 0.12192131196870534,
+      "pnl_sol": 0.021921311968705337,
+      "demo_balance_after": 9.821921311968707
+    },
+    {
+      "time": "2026-05-05T12:58:15",
+      "action": "BUY",
+      "mint": "9NMpXjw3jGpqxp4DsbxQy1WdzScWjSYssSoeqTWzpump",
+      "symbol": "Sakura",
+      "price_quoted": 4.265e-05,
+      "price_filled": 4.47825e-05,
+      "liquidity_usd": 16130.62,
+      "wallets": [
+        "Jijo",
+        "Matt"
+      ],
+      "demo_balance_after": 9.721921311968707
+    },
+    {
+      "time": "2026-05-05T13:04:54",
+      "action": "BUY",
+      "mint": "Dut7gfyTsJ6vR7ufYMiho6ppKizQe1HJdiCo3yZcpump",
+      "symbol": "turdcoin",
+      "price_quoted": 0.0001043,
+      "price_filled": 0.00010951500000000001,
+      "liquidity_usd": 25944.64,
+      "wallets": [
+        "Fashr",
+        "CoCo"
+      ],
+      "demo_balance_after": 9.621921311968707
+    },
+    {
+      "time": "2026-05-05T13:07:17",
+      "action": "TP_1.2x",
+      "mint": "Dut7gfyTsJ6vR7ufYMiho6ppKizQe1HJdiCo3yZcpump",
+      "symbol": "turdcoin",
+      "multiplier": 1.4272017531844952,
+      "pct_sold": 1.0,
+      "sol_back": 0.13558416655252703,
+      "pnl_sol": 0.035584166552527025,
+      "demo_balance_after": 9.757505478521235
+    },
+    {
+      "time": "2026-05-05T13:10:23",
+      "action": "BUY",
+      "mint": "Dut7gfyTsJ6vR7ufYMiho6ppKizQe1HJdiCo3yZcpump",
+      "symbol": "turdcoin",
+      "price_quoted": 0.000113,
+      "price_filled": 0.00011865,
+      "liquidity_usd": 27298.94,
+      "wallets": [
+        "Silver",
+        "Fashr"
+      ],
+      "demo_balance_after": 9.657505478521236
+    },
+    {
+      "time": "2026-05-05T15:44:51",
+      "action": "BUY",
+      "mint": "CYNygGWQJr6tjSSKxjVhLdsVBxWyiQaYNKekz2khbN6M",
+      "symbol": "turdcoin",
+      "price_quoted": 2.929e-05,
+      "price_filled": 3.07545e-05,
+      "liquidity_usd": 13355.95,
+      "wallets": [
+        "CupseyNew",
+        "Daumen"
+      ],
+      "demo_balance_after": 9.557505478521236
+    },
+    {
+      "time": "2026-05-05T16:04:21",
+      "action": "BUY",
+      "mint": "EHwRAeYxoBijbe7qL7zXyQRfQAK8kuFqrXpJnna1UrWf",
+      "symbol": "journey",
+      "price_quoted": 2.455e-05,
+      "price_filled": 2.5777500000000002e-05,
+      "liquidity_usd": 12165.93,
+      "wallets": [
+        "Trenchman",
+        "CupseyNew"
+      ],
+      "demo_balance_after": 9.457505478521236
+    },
+    {
+      "time": "2026-05-05T16:17:54",
+      "action": "BUY",
+      "mint": "BdHBT4afV3wEhrAsHh6ikPed5H99Kocgs7CsqH4bpump",
+      "symbol": "OREO",
+      "price_quoted": 4.253e-05,
+      "price_filled": 4.46565e-05,
+      "liquidity_usd": 16037.95,
+      "wallets": [
+        "Theo",
+        "Giann"
+      ],
+      "demo_balance_after": 9.357505478521237
+    },
+    {
+      "time": "2026-05-05T16:21:26",
+      "action": "BUY",
+      "mint": "8V9yaE8YHX2aJvLVjkxCaQXH4y8DRLhpxy5f8zCkpump",
+      "symbol": "EAGLE",
+      "price_quoted": 2.981e-05,
+      "price_filled": 3.13005e-05,
+      "liquidity_usd": 13405.71,
+      "wallets": [
+        "Theo",
+        "Kadenox"
+      ],
+      "demo_balance_after": 9.257505478521237
+    },
+    {
+      "time": "2026-05-05T16:47:32",
+      "action": "TP_1.2x",
+      "mint": "8V9yaE8YHX2aJvLVjkxCaQXH4y8DRLhpxy5f8zCkpump",
+      "symbol": "EAGLE",
+      "multiplier": 1.2798517595565564,
+      "pct_sold": 1.0,
+      "sol_back": 0.12158591715787286,
+      "pnl_sol": 0.02158591715787285,
+      "demo_balance_after": 9.37909139567911
+    },
+    {
+      "time": "2026-05-05T16:47:58",
+      "action": "BUY",
+      "mint": "5XhQW6WgQkDa3SZvJ9TMT8JQJBjHdSucnajbcHLWpump",
+      "symbol": "ISLAND",
+      "price_quoted": 2.623e-05,
+      "price_filled": 2.7541500000000004e-05,
+      "liquidity_usd": 12629.03,
+      "wallets": [
+        "Cupsey",
+        "Trenchman",
+        "Betman"
+      ],
+      "demo_balance_after": 9.27909139567911
+    },
+    {
+      "time": "2026-05-06T11:07:39",
+      "action": "TIMEOUT",
+      "mint": "24RvCxgUvuK1xHpMsQwCGJBX3iWYjJe9CcAzaa2ypump",
+      "symbol": "000660",
+      "multiplier": 0.09984002233855048,
+      "pct_sold": 1.0,
+      "sol_back": 0.009484802122162296,
+      "pnl_sol": -0.09051519787783771,
+      "demo_balance_after": 9.288576197801273
+    },
+    {
+      "time": "2026-05-06T12:10:40",
+      "action": "TIMEOUT",
+      "mint": "8UoaboY4745U4kiUPw1qFDDgAmfhbcQFuLVkqnVapump",
+      "symbol": "FREEMAN",
+      "multiplier": 0.240080725407543,
+      "pct_sold": 1.0,
+      "sol_back": 0.022807668913716585,
+      "pnl_sol": -0.07719233108628343,
+      "demo_balance_after": 9.311383866714989
+    },
+    {
+      "time": "2026-05-06T12:58:16",
+      "action": "TIMEOUT",
+      "mint": "9NMpXjw3jGpqxp4DsbxQy1WdzScWjSYssSoeqTWzpump",
+      "symbol": "Sakura",
+      "multiplier": 0.06498074024451515,
+      "pct_sold": 1.0,
+      "sol_back": 0.00617317032322894,
+      "pnl_sol": -0.09382682967677107,
+      "demo_balance_after": 9.317557037038219
+    },
+    {
+      "time": "2026-05-06T13:10:32",
+      "action": "TIMEOUT",
+      "mint": "Dut7gfyTsJ6vR7ufYMiho6ppKizQe1HJdiCo3yZcpump",
+      "symbol": "turdcoin",
+      "multiplier": 0.11967973029919933,
+      "pct_sold": 1.0,
+      "sol_back": 0.011369574378423937,
+      "pnl_sol": -0.08863042562157607,
+      "demo_balance_after": 9.328926611416643
+    },
+    {
+      "time": "2026-05-06T15:44:52",
+      "action": "TIMEOUT",
+      "mint": "CYNygGWQJr6tjSSKxjVhLdsVBxWyiQaYNKekz2khbN6M",
+      "symbol": "turdcoin",
+      "multiplier": 0.0751759905054545,
+      "pct_sold": 1.0,
+      "sol_back": 0.007141719098018176,
+      "pnl_sol": -0.09285828090198182,
+      "demo_balance_after": 9.33606833051466
+    },
+    {
+      "time": "2026-05-06T16:04:23",
+      "action": "TIMEOUT",
+      "mint": "EHwRAeYxoBijbe7qL7zXyQRfQAK8kuFqrXpJnna1UrWf",
+      "symbol": "journey",
+      "multiplier": 0.08503539908835224,
+      "pct_sold": 1.0,
+      "sol_back": 0.008078362913393464,
+      "pnl_sol": -0.09192163708660654,
+      "demo_balance_after": 9.344146693428053
+    },
+    {
+      "time": "2026-05-06T16:17:56",
+      "action": "TIMEOUT",
+      "mint": "BdHBT4afV3wEhrAsHh6ikPed5H99Kocgs7CsqH4bpump",
+      "symbol": "OREO",
+      "multiplier": 0.0404420409122972,
+      "pct_sold": 1.0,
+      "sol_back": 0.0038419938866682338,
+      "pnl_sol": -0.09615800611333178,
+      "demo_balance_after": 9.347988687314722
+    },
+    {
+      "time": "2026-05-06T16:48:04",
+      "action": "TIMEOUT",
+      "mint": "5XhQW6WgQkDa3SZvJ9TMT8JQJBjHdSucnajbcHLWpump",
+      "symbol": "ISLAND",
+      "multiplier": 0.08692337018680898,
+      "pct_sold": 1.0,
+      "sol_back": 0.008257720167746853,
+      "pnl_sol": -0.09174227983225315,
+      "demo_balance_after": 9.356246407482468
+    },
+    {
+      "time": "2026-05-11T13:52:33",
+      "action": "TIMEOUT",
+      "mint": "5XhQW6WgQkDa3SZvJ9TMT8JQJBjHdSucnajbcHLWpump",
+      "symbol": "ISLAND",
+      "multiplier": 0.06989452281103062,
+      "pct_sold": 0.0,
+      "sol_back": 0.0,
+      "pnl_sol": 0.0,
+      "demo_balance_after": 9.356246407482468
+    }
+  ],
+  "wallet_activity": [
+    {
+      "time": "2026-05-06T10:04:12",
+      "wallet": "Letterbomb",
+      "mint": "4Uxzzo64Maf8TErd3ceGYSGDUGqMCU7TdH96zr9zpump",
+      "signature": "4PtWatNThb1yDXtb3XrQiovNXoYTvm858EocNqof8snGVJxYon5TapTFpxhQxHB7XG9GLqYFLUhQqhXURyAuMLBY"
+    },
+    {
+      "time": "2026-05-06T10:05:16",
+      "wallet": "Letterbomb",
+      "mint": "EHYE5tVmH85Q1f5vEzW9gqPDs6GTY7LHgRMEAqq5pump",
+      "signature": "2na5mu3hzEx2eH6mQDfDetaKA8zoQzAiDsC1YhC4rjC4i4jsrd9iiJ8gzjXsgnNNB98EdzWja8cgEPy6owjJQ4rQ"
+    },
+    {
+      "time": "2026-05-06T10:06:26",
+      "wallet": "Letterbomb",
+      "mint": "6NuTdRtsw76JLsy5fAgwFCHajKKvXbpFuE4YMByopump",
+      "signature": "4mALqAxWrGbBUEAMmDd25HyaYDTS1DEAAEUB7JQGV4qtXPx5AR4M6YPSHGcrDYFvyrEoYEJTL9Dvy5SLJqJk1Bbb"
+    },
+    {
+      "time": "2026-05-06T10:07:16",
+      "wallet": "Letterbomb",
+      "mint": "FFSTUZ95AiQP9FXKNZfLzosFPPWZwB72Wtj5ma48pump",
+      "signature": "XB19PThCAinmYHbQ8tanpyygtxqCt9kk5x2LVWpu8zKFtyUPL19QYZLYLcPnbeGNAG8T9Ecrx92WCG2QANy7LYE"
+    },
+    {
+      "time": "2026-05-06T10:07:51",
+      "wallet": "Letterbomb",
+      "mint": "FFSTUZ95AiQP9FXKNZfLzosFPPWZwB72Wtj5ma48pump",
+      "signature": "4CQucD18ZMZygWaTwgUReQeYW4Je5SjeTBFYF4v6qdHxsDWhpupXcGSLKA2eiDAZuXZNcD3aw8uA7T5JhRcgYrNu"
+    },
+    {
+      "time": "2026-05-06T10:07:51",
+      "wallet": "Letterbomb",
+      "mint": "FFSTUZ95AiQP9FXKNZfLzosFPPWZwB72Wtj5ma48pump",
+      "signature": "4Hm8v7up4DRtbwnRkp3K3KLGHHpat2J9KiqVBfBtHvMs56d5h7LQkCgEoQ7wfGR6QFDb5pZ8QMjPa7EBN8VfYXfy"
+    },
+    {
+      "time": "2026-05-06T10:07:52",
+      "wallet": "Letterbomb",
+      "mint": "FFSTUZ95AiQP9FXKNZfLzosFPPWZwB72Wtj5ma48pump",
+      "signature": "crEjmPFCxx32ThamyxiJasrZuBGHw56hqFbUkLXmrRkSbw7yL3foDaoqvsXGbNUiq6yMhCxqFzRjkADqfFAhdyq"
+    },
+    {
+      "time": "2026-05-06T10:08:23",
+      "wallet": "Letterbomb",
+      "mint": "5nghCNk97VZfNtBrEa7GsAZGGPrVcBdTJrqADb73pump",
+      "signature": "4rYWCY91xXqoz7BFTCWVSkTi92cJPDmowciWnNTmTjSozGim26enRbCu6y8Qb8mnHmgNgwJxy4Uzucdxi3nKB6Ve"
+    },
+    {
+      "time": "2026-05-06T10:08:23",
+      "wallet": "Letterbomb",
+      "mint": "5nghCNk97VZfNtBrEa7GsAZGGPrVcBdTJrqADb73pump",
+      "signature": "5VjozM3ASiQf5yEkAs2FmJH7a6DT9sKVuqSPG96NQ5k815nEmtwdQstEdJenzRjdzKABo4jpgNYgURzbhh3LebTe"
+    },
+    {
+      "time": "2026-05-06T10:08:23",
+      "wallet": "Letterbomb",
+      "mint": "5nghCNk97VZfNtBrEa7GsAZGGPrVcBdTJrqADb73pump",
+      "signature": "TLQCdRkFKwwTyy9Y72kcA9j4SdkQurfHXynu9F8sWm2AUUS4NEsidBjH6xM2TTNfw7V5CW96cniWtBaAzKhCPWm"
+    },
+    {
+      "time": "2026-05-06T10:08:44",
+      "wallet": "Letterbomb",
+      "mint": "Yv7FGvP2BEEyP5NhnfYpeefZ3WZuoKTLRkrdSyWpump",
+      "signature": "5FJVhVjZnF9a4MAH5kv4sa2Rj5WVvTZ1rqtrWdGwFgTYENCjjFcaRU9Ajy3p8FGq8TfJw96PFMZ8KP4ZBzGtG3Rn"
+    },
+    {
+      "time": "2026-05-06T10:08:44",
+      "wallet": "Letterbomb",
+      "mint": "Yv7FGvP2BEEyP5NhnfYpeefZ3WZuoKTLRkrdSyWpump",
+      "signature": "2991XZmyTKSsRJqhfgV1kispEFUGoZmthfFWgZHkv2PXcy2s8sx7RUPwKfCoW5FqNs1DsuL4nm5TnN9b8NcDfzyC"
+    },
+    {
+      "time": "2026-05-06T10:09:02",
+      "wallet": "Letterbomb",
+      "mint": "Yv7FGvP2BEEyP5NhnfYpeefZ3WZuoKTLRkrdSyWpump",
+      "signature": "21qzcqBWHFATCdCrwvvDfarb1V6W62F4thxSU2AMLEnrsGrq4cDC38SkTvJw1V6bZNXu4LYJKMHp9MHpZ4jwUrRN"
+    },
+    {
+      "time": "2026-05-06T10:09:03",
+      "wallet": "Letterbomb",
+      "mint": "Yv7FGvP2BEEyP5NhnfYpeefZ3WZuoKTLRkrdSyWpump",
+      "signature": "53vxJstzGXTkE5Bcy71KgDQx4RSDJexj4LKPm3vkTGBCsNkuPEjENWMusz57wxGvVBDKQiCcAqDDaVtzmo7Wfbhq"
+    },
+    {
+      "time": "2026-05-06T10:09:03",
+      "wallet": "Letterbomb",
+      "mint": "Yv7FGvP2BEEyP5NhnfYpeefZ3WZuoKTLRkrdSyWpump",
+      "signature": "2r7CnyRaiBsTiPLq2spoETGxvHVkyVxZokScVJkUsT3GB8nDWmpyYZy4Rt578exSmdjoQcFivSRN2qZVzzwPtsYb"
+    },
+    {
+      "time": "2026-05-06T10:09:03",
+      "wallet": "Letterbomb",
+      "mint": "Yv7FGvP2BEEyP5NhnfYpeefZ3WZuoKTLRkrdSyWpump",
+      "signature": "32SeecH6p2gLkCJDb8oDi4v6thrPRtGyDyqXVwMZVxbW49LsK12aptAdddrSTM4bzKbxr4RXhDkBcrKfrD83NnBZ"
+    },
+    {
+      "time": "2026-05-06T10:10:00",
+      "wallet": "Letterbomb",
+      "mint": "FfwJQhhyjpQpCCaNXN4G3davhVfbw2ctuzRRLsELpump",
+      "signature": "4b92JPymmP2HdbNEmUqsaStJvxZPZBJfXkAriaBRjJ4xY3Gek1mHJSxw97qaanSCzojU4ci78XDgHx8s8en9YnGR"
+    },
+    {
+      "time": "2026-05-06T10:10:00",
+      "wallet": "Letterbomb",
+      "mint": "FfwJQhhyjpQpCCaNXN4G3davhVfbw2ctuzRRLsELpump",
+      "signature": "3VMijmEpDRPC6tPT6uj9DCJ6HD3x7k6KcQpBVRyX8Qe8ZYVBGV94UJSEG4vC7VZkt3DBxftM1iTvCrDtcKVDKPpy"
+    },
+    {
+      "time": "2026-05-06T10:11:09",
+      "wallet": "Letterbomb",
+      "mint": "C9SRQmJxB1jt4T8nam1dg3HHwPoiQq4j9UX3Cb7wpump",
+      "signature": "9xkp5W1YoUYJMTHVzMAH3JZiGmeFCoeokRpESiG7L5C76YQmSr8mvUscbKts18jsHZtfjq7qBtJ9e3aoEEU5yGL"
+    },
+    {
+      "time": "2026-05-06T10:11:09",
+      "wallet": "Letterbomb",
+      "mint": "C9SRQmJxB1jt4T8nam1dg3HHwPoiQq4j9UX3Cb7wpump",
+      "signature": "4cWiNAxPijYC9vcbrjzihkk9DGLqBxofz7DveUSoy4kp6XxzNJAejwiKMDB9WtCqHSnm31MBRy2wuW6wEDJi3oer"
+    },
+    {
+      "time": "2026-05-06T10:12:50",
+      "wallet": "Letterbomb",
+      "mint": "DGzsatrwrF91KWemKopkGAmftXQMJ9Z3T7bnCNnxpump",
+      "signature": "4fXg4FGc2xLYroNnWg36fp5XiJqy5DjDR8MM91uw1KdUg2VYuuepVG6oKTrZXytecdBBYXMwEc3hsgWDRePf3HTx"
+    },
+    {
+      "time": "2026-05-06T10:13:14",
+      "wallet": "Letterbomb",
+      "mint": "DGzsatrwrF91KWemKopkGAmftXQMJ9Z3T7bnCNnxpump",
+      "signature": "5Vh2vu2e4Ru2JKuKk8izuaU3ivgswAqkb5uUGiabhRgQisu89KotESkc65bAYngiduxSs9reYt8Bm37TwCuKzV4W"
+    },
+    {
+      "time": "2026-05-06T10:13:14",
+      "wallet": "Letterbomb",
+      "mint": "DGzsatrwrF91KWemKopkGAmftXQMJ9Z3T7bnCNnxpump",
+      "signature": "3CN9HMykLhKZ1oLBT2S314ZntjPo3tiFRk9LKVc6kuPiRBhnRmtzFXehbmUBfpMx8KthEqRkNsmda7Vui9QWiPJ5"
+    },
+    {
+      "time": "2026-05-06T10:13:14",
+      "wallet": "Letterbomb",
+      "mint": "DGzsatrwrF91KWemKopkGAmftXQMJ9Z3T7bnCNnxpump",
+      "signature": "4F5CTgHdeRaXMUM59nrD2FMuoMxuUW4J3h1Szf9idh7bHkBfjPc5Dbibsh9wB6P49kp2nN9Mp8ZZuAgk3DJ2gc6q"
+    },
+    {
+      "time": "2026-05-06T10:13:15",
+      "wallet": "Letterbomb",
+      "mint": "DGzsatrwrF91KWemKopkGAmftXQMJ9Z3T7bnCNnxpump",
+      "signature": "3GoWGyVXhCMQoQ4drJtMJFFAjeaVeD3WakELJCjuKiHqyMmRvP2Ez27pAKE8mfo38NjDe4XXG1d4BEZeAEp6YGae"
+    },
+    {
+      "time": "2026-05-06T10:14:55",
+      "wallet": "Letterbomb",
+      "mint": "9adhjs9mLTf1kr5KWBrar5tPye7qSacAkr8akcV2pump",
+      "signature": "2GgNF7wTJHws3db3QwrZimrqFy5LTTVsaCy5Rr1u8vKqZLneNeTf6PYqVwEDM5RP1x3FHs5rvqyWoPWyN6pe6zft"
+    },
+    {
+      "time": "2026-05-06T10:14:55",
+      "wallet": "Letterbomb",
+      "mint": "9adhjs9mLTf1kr5KWBrar5tPye7qSacAkr8akcV2pump",
+      "signature": "3VvB99Ks8QZbNthq6prcAEWfmNdv8yKxxPDHSiJ7XtdJPjtF7AQXd3ienG5vHCENFcUHdHYU3YkAUKLzRSQvdfvZ"
+    },
+    {
+      "time": "2026-05-06T10:19:00",
+      "wallet": "Letterbomb",
+      "mint": "Dm1c8ePURT4jugm4Qa9d9ixhrbR6QDXyQnYhgmxApump",
+      "signature": "65mPH1GbtnKTdpnnuur5yyjr1ueQxTQ428FfvxQ2kJmuhrGad5UspHvWKDgqVcB1ceNg54Yn2fxNtZfYZku858b2"
+    },
+    {
+      "time": "2026-05-06T10:19:58",
+      "wallet": "Letterbomb",
+      "mint": "AkPty8mVuh7auAC5tiqfnY6dN4ydixBey16R4QFkpump",
+      "signature": "2pauYNWrbA4nJSoNQQhQbDg27qHVEQ1nZxeuAr66Wyk113ypXRssrKQwbDvxRTE2u2Wk2cJHiq6AmtYKU4mieb69"
+    },
+    {
+      "time": "2026-05-06T10:20:05",
+      "wallet": "Letterbomb",
+      "mint": "AkPty8mVuh7auAC5tiqfnY6dN4ydixBey16R4QFkpump",
+      "signature": "4CC6NjHiVxk5hPM3mh9KHRpYFiH3rweiemWVKRNLc5LpnYA8FbpXKhAzugUqrmCz6eKXHTvGarpi1vtHLiaP6Tpk"
+    },
+    {
+      "time": "2026-05-06T10:22:12",
+      "wallet": "Letterbomb",
+      "mint": "54MpvbTcpm6a6Rp51MrbfeLGwZkhAHSWCtMpVQ5Rpump",
+      "signature": "2F7S7hnfzxwDKd2yKbcj45nprCoKGMjtTXZVGmmteSVKNMyktAodcnDSvguZ3XUbVvhCqqMVKcAwSd4NxusBPNdV"
+    },
+    {
+      "time": "2026-05-06T10:22:18",
+      "wallet": "Simple",
+      "mint": "EorHE3Aj4ftQwyouzyWy8CzWz7jfSADp87qS6uUHpump",
+      "signature": "5LojutqMHL5NjEyCRG2nPuwrMuWaTJSMoUWPiPmYBMLaYXyu1pTRJVs9QpR31mXejAk43FdJ6p75s2xQayW7F4sM"
+    },
+    {
+      "time": "2026-05-06T10:22:57",
+      "wallet": "Letterbomb",
+      "mint": "Hafc2X4V6BQzr63ppcTs8QtEtXFFjabJ1WzBzdcUpump",
+      "signature": "4yr2j1rqEAyRUea4RhaZMu9o7pz7Wy7SnXBCh5Bj4x7iu8YqdktCj7TamNGaUagbUWVFDVveMtX49QnuY6hJo3pY"
+    },
+    {
+      "time": "2026-05-06T10:23:24",
+      "wallet": "Letterbomb",
+      "mint": "6EAyx6NyB89QrtagveE54DovcRqu12FT3hRXmKeBpump",
+      "signature": "4YJr2E51Nhf4pepZ1ctFMffb3Lcqbm12NnbuLhp8s4i96XtnkQpar2xF9ugwq1QJWa8dgTqwD3inZYe2N1GqqzWS"
+    },
+    {
+      "time": "2026-05-06T10:23:36",
+      "wallet": "Letterbomb",
+      "mint": "6EAyx6NyB89QrtagveE54DovcRqu12FT3hRXmKeBpump",
+      "signature": "4NRoeRw1fM48oanAB1uC5gnpg9xDHWxYV5yAkgcWZAH28nZXXA54Ja4wPmS8GrAiW7vm9ddjZSfJqvrrYgxgYMnU"
+    },
+    {
+      "time": "2026-05-06T10:23:36",
+      "wallet": "Letterbomb",
+      "mint": "6EAyx6NyB89QrtagveE54DovcRqu12FT3hRXmKeBpump",
+      "signature": "5ycRGRcLre1y3K6K5zbzReMCSuribshVs2jyhMNhMTuJz1EWMvVaorjWbqGpcMJo3bcZDTVX2MPUgey5R685n7dW"
+    },
+    {
+      "time": "2026-05-06T10:23:36",
+      "wallet": "Letterbomb",
+      "mint": "6EAyx6NyB89QrtagveE54DovcRqu12FT3hRXmKeBpump",
+      "signature": "3DUGyTWFwgvQzcdqGbfb2Fh8wjnbAozVvhwddTAWJ4xkX5CviHfoUeLZt94YaAMGJgsyQosXFW1M1mCpTdwRvbyB"
+    },
+    {
+      "time": "2026-05-06T10:23:36",
+      "wallet": "Letterbomb",
+      "mint": "6EAyx6NyB89QrtagveE54DovcRqu12FT3hRXmKeBpump",
+      "signature": "2BnSxZ9gjdaRZvqRHiKNoY34tFxD1yc2ueTDDZvCyECqhDvJcGmR1n97st1aDeAq8Renme6yNNexUAvHDiikKuQX"
+    },
+    {
+      "time": "2026-05-06T10:23:36",
+      "wallet": "Letterbomb",
+      "mint": "6EAyx6NyB89QrtagveE54DovcRqu12FT3hRXmKeBpump",
+      "signature": "4CcnEoH8k7PH1SBBdiextxPdnZH5JPuiQQXfnANd18cAceYX7DTCCrsff3hXPqwQdL5QwDVxwHUghdM6uCiTdwpf"
+    },
+    {
+      "time": "2026-05-06T10:24:31",
+      "wallet": "Letterbomb",
+      "mint": "3AbxtyjGfvWtr1JBPgcKPkcezuj5WYhnRY4AQ77Kpump",
+      "signature": "4Hkr8nwoByMyjJFV62BXAGwy8G88iwzFGeTgPH11oPgvzdAjgo8uChA6UGUqpjsCfCx4WuWtwVsXHUwU1g1rjLzB"
+    },
+    {
+      "time": "2026-05-06T10:24:42",
+      "wallet": "Letterbomb",
+      "mint": "3AbxtyjGfvWtr1JBPgcKPkcezuj5WYhnRY4AQ77Kpump",
+      "signature": "FhMFMAvA1Nv9kn3iG1vcbH4ux5zF5mx3XpZD73Nkw9tzY5XE9mPcdUyELmW2mS5dsoxh9TYKkwDaRAid4EaNcNc"
+    },
+    {
+      "time": "2026-05-06T10:25:01",
+      "wallet": "Letterbomb",
+      "mint": "3AbxtyjGfvWtr1JBPgcKPkcezuj5WYhnRY4AQ77Kpump",
+      "signature": "2asXNjvzMzK9eC4i1SekWJ32iYbtqkK6GgzNsjiZtCT3iH3GD8z9Dri1MeGGsqEKGqZ2SovM9XSJtMdM9JVwcwDV"
+    },
+    {
+      "time": "2026-05-06T10:25:33",
+      "wallet": "Letterbomb",
+      "mint": "FxchCUWEEgfEeLCakr6h9vUoUQLSoe3xaKgDoqSKpump",
+      "signature": "csn3r6L8QYPgNeVBG4tMqGQzWi9pNTZPqT5svx35ZHHXEa71Y2P6jMMSwxdG9bDGzbGWBkPS2SpvkKT8KZZ3B2V"
+    },
+    {
+      "time": "2026-05-06T10:26:24",
+      "wallet": "Letterbomb",
+      "mint": "7JeZBN4gDNBqFZrCWLbzsaB3FshJvC9VU2iPrvt7pump",
+      "signature": "32LkFbv5sDB5YDq6B35XfxJUqoesukz3DJ1KY2to3sVuDZXEa4pke74Mwa7LdYW7VYeY4ftTC7AMLQkVrEVgkGiw"
+    },
+    {
+      "time": "2026-05-06T10:28:20",
+      "wallet": "Letterbomb",
+      "mint": "7JeZBN4gDNBqFZrCWLbzsaB3FshJvC9VU2iPrvt7pump",
+      "signature": "4TeY5xU8N6z1SoUTwL3uFxkoB5JttZQgyETvQYRLBW3pZPyec6iPHD6Ghd9aasoK1jkqVZdHA9hsvuVc7UdaZmoZ"
+    },
+    {
+      "time": "2026-05-06T10:28:26",
+      "wallet": "Letterbomb",
+      "mint": "7JeZBN4gDNBqFZrCWLbzsaB3FshJvC9VU2iPrvt7pump",
+      "signature": "428LAXyLwpZseyMHfuHcCBciG9qZv4AM7W5akbQCwjddNCjncZjeoNF8M7L8kJHQS2bYUxqNUAY5PoknpWi3dAH2"
+    },
+    {
+      "time": "2026-05-06T10:28:37",
+      "wallet": "Letterbomb",
+      "mint": "7JeZBN4gDNBqFZrCWLbzsaB3FshJvC9VU2iPrvt7pump",
+      "signature": "2Mu3oB34wgu4Pbhsm6XoiSXFM9LdQcU7bygErvcx5vHNgLrQtfFh7MfVi6LhF7jYG21Ky19oE8NPWkHbZx2brutA"
+    },
+    {
+      "time": "2026-05-06T10:29:03",
+      "wallet": "Letterbomb",
+      "mint": "7JeZBN4gDNBqFZrCWLbzsaB3FshJvC9VU2iPrvt7pump",
+      "signature": "4EH3LK9NzThcHSXBsNePHHZ94Gg3QNkkB9vgZ8p62aserS1zFiyB37LmFzp8c948hJPv2hiTv4NjdiGMvQx1Gqi9"
+    },
+    {
+      "time": "2026-05-06T10:29:27",
+      "wallet": "Letterbomb",
+      "mint": "7JeZBN4gDNBqFZrCWLbzsaB3FshJvC9VU2iPrvt7pump",
+      "signature": "1XtNZkqo3uwyqQe6Envjy6ncwgdPgnoQBVDhasw84cHqkrqhE4cdU6EBSNphnB6orsWqZM2qWgaBAY5mDZxVYg6"
+    },
+    {
+      "time": "2026-05-06T10:30:18",
+      "wallet": "Letterbomb",
+      "mint": "5eLrdCqDxHx1tiEtKEVoBx6detcqb9oJn1y1n7CTpump",
+      "signature": "NbWG1mKppqrqz8xYNuj8GwvyHJn6MUoEkor4uDTRSWzCNm6npbmpaoT2RtHRDEcVSFC2NnNVvvVkM3AsikBNxnM"
+    },
+    {
+      "time": "2026-05-06T10:30:52",
+      "wallet": "Letterbomb",
+      "mint": "BQtkAQvm1KLN5QkjuWhxuWw9xKbkb2zHL624N2qnpump",
+      "signature": "5NT4CSydZ5RoawgoREZF9PMxKHYqXQjKvrXinvy8d1HuynZGPCeTY2Scq74GHHx4hVvtdmDzjimAsTX4cuwQqMvC"
+    },
+    {
+      "time": "2026-05-06T10:31:14",
+      "wallet": "Letterbomb",
+      "mint": "DgYuJDKY2McZgeHCxdcAoif9F652CAdzENHTpQp4pump",
+      "signature": "5aD8jn25kau8ZxpkEdAUGFVpSizpvvoD83w2co6iXRb8TUeDDP5D74mnmMdjiH9FC6TiUvbqCmEPFAHC5r6gpRC2"
+    },
+    {
+      "time": "2026-05-06T10:31:27",
+      "wallet": "Letterbomb",
+      "mint": "DgYuJDKY2McZgeHCxdcAoif9F652CAdzENHTpQp4pump",
+      "signature": "BhrHQvkzGcQDRZwod4iLqSNjbdLUsFidDXtQkgnEbU566DSBxLzkjci4h3qwyfUVFEcDkgQrsG4M7eyo4gm4HR2"
+    },
+    {
+      "time": "2026-05-06T10:31:28",
+      "wallet": "Letterbomb",
+      "mint": "DgYuJDKY2McZgeHCxdcAoif9F652CAdzENHTpQp4pump",
+      "signature": "5ZXsccVia6PeKWUudjnZuCr18sQtLbtMyTGwE9FeezygremzMAGDgHewonDHhc6xAwTaUMLfEkjrKyR4ZN2fB9vS"
+    },
+    {
+      "time": "2026-05-06T10:31:28",
+      "wallet": "Letterbomb",
+      "mint": "DgYuJDKY2McZgeHCxdcAoif9F652CAdzENHTpQp4pump",
+      "signature": "5PFGATBhJZtZ7huEYN4qY9gYwE3LrBku3vppbkRRz87LhDPbCxBW2avFKUiNPjeB1XFAb5SPdYKFBHxvpn6dNZzr"
+    },
+    {
+      "time": "2026-05-06T10:31:29",
+      "wallet": "Letterbomb",
+      "mint": "DgYuJDKY2McZgeHCxdcAoif9F652CAdzENHTpQp4pump",
+      "signature": "63BdqbrmufmZppgYyKpMVi8NePJd6iKa7FK6uJsYGppAX7M95Ehc9HJAhaEYkz3g9hty4EXvohiEbYfc9vZXgDcx"
+    },
+    {
+      "time": "2026-05-06T10:31:29",
+      "wallet": "Letterbomb",
+      "mint": "DgYuJDKY2McZgeHCxdcAoif9F652CAdzENHTpQp4pump",
+      "signature": "5ZZHBdWP8AzoEcNXU3nQ9ryQv7mszoyq87MAAPshytqjuzP95ikC4ECrgvyjRomnDLZoL4qyZvbJZgortj5zfgaM"
+    },
+    {
+      "time": "2026-05-06T10:31:40",
+      "wallet": "Letterbomb",
+      "mint": "DgYuJDKY2McZgeHCxdcAoif9F652CAdzENHTpQp4pump",
+      "signature": "2Qs2MKkJvVbEcnFQZd5bsvEgwou7Pj3Cyomk64QpqM4K1qY4zoZ46SUuAUDkqusymMFWm6FufkwGTztzt9sqtXi"
+    },
+    {
+      "time": "2026-05-06T10:31:41",
+      "wallet": "Letterbomb",
+      "mint": "DgYuJDKY2McZgeHCxdcAoif9F652CAdzENHTpQp4pump",
+      "signature": "2dpP5HvikFVX5Nk9R7K7cZnoUyBBpXEfseW2p2rXiuzzhQWgcuF1UsfDoJe2wAm6UV5WgCsuR4E6uwvDfXQgG5NA"
+    },
+    {
+      "time": "2026-05-06T10:34:22",
+      "wallet": "Letterbomb",
+      "mint": "GTtqgwwVF4KL8KgcH3rq6rsfiWh2KcZKQNcgdpmypump",
+      "signature": "2tSTwarD2ybXbyysgrc7k3SXozoMHoNYX2ZAQRXDZPyNKrBS1njq93yzy7Mi888UxMGPjpSAsW9Zop2ujgTfBWmD"
+    },
+    {
+      "time": "2026-05-06T10:34:22",
+      "wallet": "Letterbomb",
+      "mint": "GTtqgwwVF4KL8KgcH3rq6rsfiWh2KcZKQNcgdpmypump",
+      "signature": "2T6Dqk4NJk8UTkTNiBipd7ndcxmiz2Qep3uJWKpowRfTHJLGfq1jUokBm8StSYfyZAmaAGhgEywWEkoYh8NV3Nzx"
+    },
+    {
+      "time": "2026-05-06T10:34:52",
+      "wallet": "Letterbomb",
+      "mint": "8QaHprn1bFic6MZFwRYCUXJi4cJJecNMibN3Ebf2pump",
+      "signature": "3fb89xrw6PNhd1RRvauBpECds3na2kpcpWi2952VFzSrao1Hw7ZBLgy2MkNyAHPq83MUqTsoymSZPqYGA2Pfo34A"
+    },
+    {
+      "time": "2026-05-06T10:34:53",
+      "wallet": "Letterbomb",
+      "mint": "8QaHprn1bFic6MZFwRYCUXJi4cJJecNMibN3Ebf2pump",
+      "signature": "4m3kSVDkJcmPio2wM1kCnvHs7u1DAfgnGYv1Sn3t2ZtWW6AmkV1dCRE7yguBgzA9rwHSbTGQ3ppSjKhR48EM3JCq"
+    },
+    {
+      "time": "2026-05-06T10:35:03",
+      "wallet": "Letterbomb",
+      "mint": "8QaHprn1bFic6MZFwRYCUXJi4cJJecNMibN3Ebf2pump",
+      "signature": "5qDwTGsETRpDBAE2BwPvpkj5ye2X2je63KKT7aucfspGee96ct6px7ypXqxaeCgG21spDb4mwhGyEwSZo8ErCYgr"
+    },
+    {
+      "time": "2026-05-06T10:35:03",
+      "wallet": "Letterbomb",
+      "mint": "8QaHprn1bFic6MZFwRYCUXJi4cJJecNMibN3Ebf2pump",
+      "signature": "5SjNSNoT9zDSwP2KJmCgqFLBztdRna17t9vqtHFxKbMUYe3FVPK585qZG7moMo8TdDjYBLHzsyYjQR2AY1n54yXB"
+    },
+    {
+      "time": "2026-05-06T10:35:03",
+      "wallet": "Letterbomb",
+      "mint": "8QaHprn1bFic6MZFwRYCUXJi4cJJecNMibN3Ebf2pump",
+      "signature": "U9Dj4GdNaxkWzAoLTrUAkzXRaj9fjdNSDLqJEmk8NMAmpQ6ZvV2SSujXhrgx8hrKcKy9C5QNFGGWHqFu2soV4q2"
+    },
+    {
+      "time": "2026-05-06T10:35:03",
+      "wallet": "Letterbomb",
+      "mint": "8QaHprn1bFic6MZFwRYCUXJi4cJJecNMibN3Ebf2pump",
+      "signature": "2ZKjxe7MLmSpprpkxXXSy3EkkGxNQF3ihP2ann7rJTcvTyQa7dXUrorzDke1adWZhRPFVQswszsdAG1GxXpC3YZK"
+    },
+    {
+      "time": "2026-05-06T10:36:37",
+      "wallet": "Letterbomb",
+      "mint": "hpUn9wWmwPhdp8GTRqYTyF63wpDnRKUgBn1f1nkpump",
+      "signature": "2LfoN51MzonCNgYNaaondSmPWCxjTURCbktGHzMWxpo3fakjcVDcaR9vd7fEQ574Q2LhRKf2UNCmLrU3JiJ1HvCw"
+    },
+    {
+      "time": "2026-05-06T10:36:38",
+      "wallet": "Letterbomb",
+      "mint": "hpUn9wWmwPhdp8GTRqYTyF63wpDnRKUgBn1f1nkpump",
+      "signature": "3RfX8xrNDk4hrjcpn9Qh4QZ5SK7NFA2QeDpsEnCugJLF2CpiJQTx2H3bPMiDkuW4jD9fG6kX4aYG6qXgvBcgVay4"
+    },
+    {
+      "time": "2026-05-06T10:37:17",
+      "wallet": "Letterbomb",
+      "mint": "EScCaQbFPsUTmqsCjW7vfWpaKe2WhxyNHtjBFwofpump",
+      "signature": "2RhPjTL9DxhLoWzBC24ncc4D11m7sWtmwnnu6TC3mFnqbUVeT4fHA4bpugP6osda4BTkenHMX9nJLCAtgaA2P4js"
+    },
+    {
+      "time": "2026-05-06T10:38:25",
+      "wallet": "Letterbomb",
+      "mint": "6rkZccaDntdgrW86gHBPkDR1v53dB1uqRebJcybpump",
+      "signature": "5GFnF2MNuvggPK81zeAHAJ2VHzQXE8bvTENB5APJmYHxCQC8C45AvPQRyKsneeyMuLYT17RgPirE9BBi8g554YF4"
+    },
+    {
+      "time": "2026-05-06T10:38:25",
+      "wallet": "Simple",
+      "mint": "5NPJ4FRUFQQPVdp3ts4rMJUDr8jKuqNG2RYUpgW8pump",
+      "signature": "57bF1uPUbNJAvhnEih5y2kqpdwr1fwXTso2A7qvRykAP2PAz3vJcc3pCvQdgysnKmxqF8daour2ZwdXWHzw3jdro"
+    },
+    {
+      "time": "2026-05-06T10:38:25",
+      "wallet": "Simple",
+      "mint": "5NPJ4FRUFQQPVdp3ts4rMJUDr8jKuqNG2RYUpgW8pump",
+      "signature": "3DjKKCpgcpNVET65QbX22eCh1a4rdDfPLL7C1awQ3umVqfgczJGX6kEqSBn1Mac4BzmKEsMpcdLp35fFF45NRAGE"
+    },
+    {
+      "time": "2026-05-06T10:38:36",
+      "wallet": "Letterbomb",
+      "mint": "6rkZccaDntdgrW86gHBPkDR1v53dB1uqRebJcybpump",
+      "signature": "32fhkgo24GYDoN4iGr2aHxQNBaTnNjGHja1aWinYQwTEFtTDE6HHAddCSfGdDwHTb92kPnZMfWAVYwm8D7xawUXA"
+    },
+    {
+      "time": "2026-05-06T10:38:46",
+      "wallet": "Brian",
+      "mint": "7WkLdA2teDz5JmwBkFnkYEfSCiFt6zmHAth1mcFJpump",
+      "signature": "5uxFs6h2QWGY4KFBY1waCUqF1RDghX9Y4SbX9Qzf1HJpYXZ4T1PLW1K6PFxPsbB2jjA8d67AX7Mp662TPZKS712D"
+    },
+    {
+      "time": "2026-05-06T10:38:56",
+      "wallet": "Simple",
+      "mint": "5NPJ4FRUFQQPVdp3ts4rMJUDr8jKuqNG2RYUpgW8pump",
+      "signature": "4N19LpZwZFxwcRJYTo3pQmwkQMBmxNsVf8fN8mMw3wQgHAdwB43Uebe2RJWEbvRfjDLms66UNZgbQCTKMJwnweeq"
+    },
+    {
+      "time": "2026-05-06T10:39:18",
+      "wallet": "Letterbomb",
+      "mint": "8Y2ZEgdtd9s57Ev8i5ERFuvsnjCKEGzETeDwuqKpump",
+      "signature": "J3o3UqMLKWjJxzjfF7t2x7cW94WtbfRJMRpddbRaEtNBSHjuN8gLrtXsDb4YZrVkBu6kv7UQceTnZCnYnvgTHQm"
+    },
+    {
+      "time": "2026-05-06T10:39:29",
+      "wallet": "Letterbomb",
+      "mint": "8Y2ZEgdtd9s57Ev8i5ERFuvsnjCKEGzETeDwuqKpump",
+      "signature": "5JUrdDHiPUqFUzR9hwDYSnSf2GFrMkPGhrAd2Qpa27f9NLbw1DdE7wMHBnYTu8QYLUMkqznpTsKfbqE5TP9cgwWP"
+    },
+    {
+      "time": "2026-05-06T10:39:41",
+      "wallet": "Letterbomb",
+      "mint": "8Y2ZEgdtd9s57Ev8i5ERFuvsnjCKEGzETeDwuqKpump",
+      "signature": "47SqwrBvigwMb55AXAYvgcr4SdNwFS6CLYH4x3rEpNrpNjfF6AjCHnc6oy8W1zZaAWmVGN1epREZgufhiR82RL3z"
+    },
+    {
+      "time": "2026-05-06T10:39:41",
+      "wallet": "Letterbomb",
+      "mint": "8Y2ZEgdtd9s57Ev8i5ERFuvsnjCKEGzETeDwuqKpump",
+      "signature": "HfEJZVc2DseTSPRBnQjPLa2C8P2GFchxjWpghkZaFuZKevL6aUvLxbT1YWJmJgAGfh5KZCBeBwwuYLEg3KsdWJW"
+    },
+    {
+      "time": "2026-05-06T10:39:42",
+      "wallet": "Letterbomb",
+      "mint": "8Y2ZEgdtd9s57Ev8i5ERFuvsnjCKEGzETeDwuqKpump",
+      "signature": "5ZehbcouhwARQh8g4qqJaVgjoQtvXbA35WYYEKkczJSgTuHhECbEHK29Fmv3TEGN8RE6d54yiJr354NfktTmE4i4"
+    },
+    {
+      "time": "2026-05-06T10:39:42",
+      "wallet": "Letterbomb",
+      "mint": "8Y2ZEgdtd9s57Ev8i5ERFuvsnjCKEGzETeDwuqKpump",
+      "signature": "67e5nbxLeWy59H22J67dSTUFbeqNhPcQe9SsKHbP7mpsENmRqjKxV2ogxqmDzqc7Xa5dEZyAgzTKLVZx1i81fs7J"
+    },
+    {
+      "time": "2026-05-06T10:39:42",
+      "wallet": "Letterbomb",
+      "mint": "8Y2ZEgdtd9s57Ev8i5ERFuvsnjCKEGzETeDwuqKpump",
+      "signature": "2rLWbGEtVe1sUdeMrN8Vv9C6zw9iXSZw4tMEJHvyZ7u77Gm7BE5NBGQkRP2y9xNaP6bJbq5GRLM5XyiJakJzga4i"
+    },
+    {
+      "time": "2026-05-06T10:39:54",
+      "wallet": "Letterbomb",
+      "mint": "8Y2ZEgdtd9s57Ev8i5ERFuvsnjCKEGzETeDwuqKpump",
+      "signature": "YAMz6xLGMYqoR2nNbor4FStRr95Y6v3vDqPoNo6ei2E2T3Z8uVJ7ywN4RHmos24fEKiyhdF9PnvSaH42FtrALJk"
+    },
+    {
+      "time": "2026-05-06T10:39:54",
+      "wallet": "Letterbomb",
+      "mint": "8Y2ZEgdtd9s57Ev8i5ERFuvsnjCKEGzETeDwuqKpump",
+      "signature": "5142omuAWVDFbHGxv83xE6QsPYUjQEK8ZNnW81wBnd8jUKTg4G9y4r5VMZPJB2Q27ywWcF78etsmvN9vKnGTKVzb"
+    },
+    {
+      "time": "2026-05-06T10:39:54",
+      "wallet": "Letterbomb",
+      "mint": "8Y2ZEgdtd9s57Ev8i5ERFuvsnjCKEGzETeDwuqKpump",
+      "signature": "5q79TEiwEPXtWC7JooLz5T5GdFCr6GwJcv9XVJRc7E5Jm4LQRoC8Kx6q4cM4A3PUvB2JxfutJJhCVWgY9dGPDQEt"
+    },
+    {
+      "time": "2026-05-06T10:39:55",
+      "wallet": "Letterbomb",
+      "mint": "8Y2ZEgdtd9s57Ev8i5ERFuvsnjCKEGzETeDwuqKpump",
+      "signature": "4h8musAngSPRPxxifkjaWFYuLDMTXbX6TU9uKrnJ5rGXjvKjXDMPspbepFN89yxG5TJF25MdP4eQqfZDPfivs3Bu"
+    },
+    {
+      "time": "2026-05-06T10:39:55",
+      "wallet": "Letterbomb",
+      "mint": "8Y2ZEgdtd9s57Ev8i5ERFuvsnjCKEGzETeDwuqKpump",
+      "signature": "NxPypqMRMx6rbqTsqWf68bqC7xFGhtVWxsjos6q9jLj9CGciNzVKCnoaJ6BjT4T4uK5RcR2goSjteXFJDQLc6SY"
+    },
+    {
+      "time": "2026-05-06T10:40:13",
+      "wallet": "Letterbomb",
+      "mint": "8Y2ZEgdtd9s57Ev8i5ERFuvsnjCKEGzETeDwuqKpump",
+      "signature": "Gg1vxfHCoebCeLWeHozneouRz8VxaFd9sj1dwkteGtb3i2sFpWRrkouid4SDHc7JmeGofo2yhrLqvPbgFpupXpz"
+    },
+    {
+      "time": "2026-05-06T10:40:13",
+      "wallet": "Letterbomb",
+      "mint": "8Y2ZEgdtd9s57Ev8i5ERFuvsnjCKEGzETeDwuqKpump",
+      "signature": "CNZpgEaHxcQtRGC9LR4AL2QiZjhZg59onPhjrsY3FWqvH4ihhGJLNgQgvso4eFUJoH7eSwWv84Ty1aKN3k1rgXz"
+    },
+    {
+      "time": "2026-05-06T10:40:13",
+      "wallet": "Letterbomb",
+      "mint": "8Y2ZEgdtd9s57Ev8i5ERFuvsnjCKEGzETeDwuqKpump",
+      "signature": "2XQ1Z5hrenSaDo2V6KCFeggHrbsQE5pTehuctdR5kepiNfXwydSSpG4fZb8DSBSgJze7yV8vBKJXXEs287pP8m5H"
+    },
+    {
+      "time": "2026-05-06T10:40:14",
+      "wallet": "Letterbomb",
+      "mint": "8Y2ZEgdtd9s57Ev8i5ERFuvsnjCKEGzETeDwuqKpump",
+      "signature": "4zFPEbGFbbFkiUFm7matR78FDFuZervNQzahT7qGv4XxP2f1g831dPkvKm2BNJEqkBfM2Ao4jotWnDPkFbNaADYz"
+    },
+    {
+      "time": "2026-05-06T10:40:14",
+      "wallet": "Letterbomb",
+      "mint": "8Y2ZEgdtd9s57Ev8i5ERFuvsnjCKEGzETeDwuqKpump",
+      "signature": "kqbvqUSWo3CZskwAV5KWThTEYTfwhyvdFgKfYsv72bSb5nUa1K46sDyfBbZ8FKZVP1XN7ji3kiGRjaXy9sWGEHn"
+    },
+    {
+      "time": "2026-05-06T10:41:07",
+      "wallet": "Letterbomb",
+      "mint": "3ANLmgu3JrL2KRsRUBxCbBcDtyS1cFnbGgjmVaz6pump",
+      "signature": "61fzsaqv9NDNGLKSQkTrwD6cQsvdoyCAJQnUq71KK7M4QDZBuGrzuv3RqCMJDVRsFm1pqQjHpN98eBTdkRLjBGZX"
+    },
+    {
+      "time": "2026-05-06T10:41:32",
+      "wallet": "Letterbomb",
+      "mint": "3ANLmgu3JrL2KRsRUBxCbBcDtyS1cFnbGgjmVaz6pump",
+      "signature": "5PJEoxYBZLkL8HpA8HRartkSLbQ4syvV5QkLAFS766PtZR3xqf8yV1qJpBzJwuxf5fs43TPJwsGn51tdFwmTqX8N"
+    },
+    {
+      "time": "2026-05-06T10:42:00",
+      "wallet": "Letterbomb",
+      "mint": "Cda2H6eP9BpE5Y759yp3FrCv8J6YZtECdVnR6G5kpump",
+      "signature": "3FwagPeAYJUoLJ7reLb5hZsj3cM3o7CirFppWu56zF2DrR5omXoAMdjNoJuoQLvrC43FHznaTHh4rkHTgGo6tFSX"
+    },
+    {
+      "time": "2026-05-06T10:42:15",
+      "wallet": "Simple",
+      "mint": "Cda2H6eP9BpE5Y759yp3FrCv8J6YZtECdVnR6G5kpump",
+      "signature": "QmuUr6RzKHeV7FUc9oyo835B3anQpo6bZJEfkjC1PHqRZC48agfU8he3kvnvExcfJKq25gAgp9HRJfnZPqJaDxo"
+    },
+    {
+      "time": "2026-05-06T10:42:15",
+      "wallet": "Letterbomb",
+      "mint": "Cda2H6eP9BpE5Y759yp3FrCv8J6YZtECdVnR6G5kpump",
+      "signature": "3vPcmBXYiBRSEsQmf4yJZ3ZNayqwtTnp8N6ioHKozJ7k1F4vimtW8U93EPLHgRbezLxneVuPqyxdGcmJNmsQt3t5"
+    },
+    {
+      "time": "2026-05-06T10:42:15",
+      "wallet": "Letterbomb",
+      "mint": "Cda2H6eP9BpE5Y759yp3FrCv8J6YZtECdVnR6G5kpump",
+      "signature": "7GVNyTvysmxNct6XU6qBkod8traX1sTt1Ewe2CKdz6JXg4Qh67Kh3pgia5qjpPBHqWuPgVjcKLacqZA4W1TW7nV"
+    },
+    {
+      "time": "2026-05-06T10:42:16",
+      "wallet": "Letterbomb",
+      "mint": "Cda2H6eP9BpE5Y759yp3FrCv8J6YZtECdVnR6G5kpump",
+      "signature": "5sonwufofYxgLhGh2L9jibczPrxZaXCgj6dSLqC8eFNJYMvU2Zv5P1NqFJGq8zsgguL8wnCgSWxJDTgBDd6gchQn"
+    },
+    {
+      "time": "2026-05-06T10:42:16",
+      "wallet": "Letterbomb",
+      "mint": "Cda2H6eP9BpE5Y759yp3FrCv8J6YZtECdVnR6G5kpump",
+      "signature": "3JNk98oyNNdwcTZUCia9YEYBf1Xm8vkBFK2ybhbYtyNPehXCQkLJgSArnZdV8m4K1GAr1xpT6MNrMDsDxkU6tD5"
+    },
+    {
+      "time": "2026-05-06T10:42:16",
+      "wallet": "Letterbomb",
+      "mint": "Cda2H6eP9BpE5Y759yp3FrCv8J6YZtECdVnR6G5kpump",
+      "signature": "2H7sEnpTSGj33b5W8H8eboF8wyDc2ULRXggM3EvRADZQ1EL87SmiCxGVS6nFYvJudFKWb8Z8jDAsARsfHic8JGHH"
+    },
+    {
+      "time": "2026-05-06T10:42:36",
+      "wallet": "Simple",
+      "mint": "22znbwtb2uRwYydfXRW788UJ72MEpcLQiqMBaRuYpump",
+      "signature": "42cFJJW9k1HDMzaHAc46RUW3uLv6iGgHtBZFVMsrgiScu1GvRZhaH29fYpmzgzshVsNF2T9JqrsiSP6iGSnWA8qF"
+    },
+    {
+      "time": "2026-05-06T10:42:40",
+      "wallet": "Letterbomb",
+      "mint": "keVEcmoLc9mjF8fFchfZdcNPNHSFs6Z2mSEmqoepump",
+      "signature": "4rgNXW5evvbqpMSgmHGykBDLu5n1UBo2a5H8BqXDzcWB7V4aHGaJJ7kmQPbsvELuzV4R7bzJA53rEbgWE9DaKqe4"
+    },
+    {
+      "time": "2026-05-06T10:42:40",
+      "wallet": "Letterbomb",
+      "mint": "keVEcmoLc9mjF8fFchfZdcNPNHSFs6Z2mSEmqoepump",
+      "signature": "39P5ziMd9DbqTwcHm2foLAfdmjRGL3hnkRJbbg7ReDehwpQUKpvUzbiWZNDx33nDb57q3cDNGLiRAeXLmjiWQs7R"
+    },
+    {
+      "time": "2026-05-06T10:42:46",
+      "wallet": "Letterbomb",
+      "mint": "keVEcmoLc9mjF8fFchfZdcNPNHSFs6Z2mSEmqoepump",
+      "signature": "BjF1caGNtrMezcVkBWw21n3PfToBvedYsvT8KHSyA3yMNqVrQ5gzEViDqbmemJmFbrADhKFrW2cGVYB6YKEuESP"
+    },
+    {
+      "time": "2026-05-06T10:42:47",
+      "wallet": "Letterbomb",
+      "mint": "keVEcmoLc9mjF8fFchfZdcNPNHSFs6Z2mSEmqoepump",
+      "signature": "4V4mudoAE4GoG24oYYWqwNFTbiRhKVWEUAgBbTJTnYauQRxRdbU5JFa661k28yMDKWsT7zwtXgerBfM995FdF4nw"
+    },
+    {
+      "time": "2026-05-06T10:42:59",
+      "wallet": "Simple",
+      "mint": "22znbwtb2uRwYydfXRW788UJ72MEpcLQiqMBaRuYpump",
+      "signature": "37PGBEvgr1SMS2ef2VjvwKpbvrTyZzH7sTUjTr4sNbo6xJ8wLcS3yEGSK3PomnYQgvpMovLraGg5R5qPE3Qw4T6B"
+    },
+    {
+      "time": "2026-05-06T10:44:11",
+      "wallet": "Letterbomb",
+      "mint": "7HEdaVcF8cHxvbyPrjmcNxZUGzofseNyTGjoCWWcpump",
+      "signature": "3MwTh9hx5qDgURz8nEgUzprwoFMsyTAhjR1xXFEE1Ptzamg8iddgdNLUK4ggWToKu4JaFF8Gv1qA3Z7rxauT27d7"
+    },
+    {
+      "time": "2026-05-06T10:44:11",
+      "wallet": "Simple",
+      "mint": "8spyJc4cNgETPqYCVFJiWtoskN1ePK79xsty8BH1pump",
+      "signature": "nEqamrJ4t9TxqQtyAbar3bzxcAasyT6wMvoLuyReuomEtYarzVDv7CZ1ytUqmmxNSSecaohffLGeCaoQG4EFTrc"
+    },
+    {
+      "time": "2026-05-06T10:44:22",
+      "wallet": "Simple",
+      "mint": "8spyJc4cNgETPqYCVFJiWtoskN1ePK79xsty8BH1pump",
+      "signature": "yEjGGKSxEGBxWU4kBpTmJ7D5m7ieyA2LnjQHKaYjPV4p32cZD3ZQxZZxdyih5NMY3Xzq1otktTuzvJnqTJSg3TN"
+    },
+    {
+      "time": "2026-05-06T10:44:22",
+      "wallet": "Letterbomb",
+      "mint": "7HEdaVcF8cHxvbyPrjmcNxZUGzofseNyTGjoCWWcpump",
+      "signature": "5cTmuWdQ8oJSRZFEQksdgdvqXTsq1y21oQjrap8iTkrvNsyL4hw99grSBVoGx48m2R3KejcRTvXXHY5R8RaQyNSS"
+    },
+    {
+      "time": "2026-05-06T10:44:23",
+      "wallet": "Letterbomb",
+      "mint": "7HEdaVcF8cHxvbyPrjmcNxZUGzofseNyTGjoCWWcpump",
+      "signature": "2aXATX5GuBQ1mZs4KW7iDFdVJvCjXYSF78fxtLiULNoonRSfXJdCZh8XPVftQgHr28o53sjomVKcf25H32npTP3P"
+    },
+    {
+      "time": "2026-05-06T10:44:23",
+      "wallet": "Letterbomb",
+      "mint": "7HEdaVcF8cHxvbyPrjmcNxZUGzofseNyTGjoCWWcpump",
+      "signature": "tLb4i82PpXdaHmUeJMPRWcPMbS8BRYaEvRAdgfm6YmzPcstD7jMtvx72CzhghuMa4QxaYB9KHEZHoYUkhX2VLfK"
+    },
+    {
+      "time": "2026-05-06T10:44:23",
+      "wallet": "Letterbomb",
+      "mint": "7HEdaVcF8cHxvbyPrjmcNxZUGzofseNyTGjoCWWcpump",
+      "signature": "4h9X1zs9CoQu3dQcVTbYTdKyk1Dh3v1MtdoGvJJ2r8J8MLZoXubsYS5mNY4egkSUBAYUxyYDkutgscqkCTvYVNRs"
+    },
+    {
+      "time": "2026-05-06T10:44:23",
+      "wallet": "Letterbomb",
+      "mint": "7HEdaVcF8cHxvbyPrjmcNxZUGzofseNyTGjoCWWcpump",
+      "signature": "3ChyvP9Q7DdJ6kt6jjgzNNFc9xapWLyiv7vo28V68bvfoi9kkUAd6YTe631Xca2Wxhwpk2Dn4beZbF9L79QtY6Nf"
+    },
+    {
+      "time": "2026-05-06T10:44:42",
+      "wallet": "Letterbomb",
+      "mint": "B1HR5zLLfZNHTvM7LJGi1GmJU5EvjnCPPRV7XW9kpump",
+      "signature": "4HA7dKHfgBKuHBJySJ13tK4aa8451pqc9wudAXNNpEDwuVPWqqNKCA8Xbjsqf3j6aBoewdv8Z6eNGMxPaFxDWWL3"
+    },
+    {
+      "time": "2026-05-06T10:45:05",
+      "wallet": "Letterbomb",
+      "mint": "4pS4CUXLWQEXFHJq1vusyDMgcZFzx533q5nhppi3pump",
+      "signature": "4AdGkfVAsa9hZGELKCvhqCxLx4dHBbPKvUXNTYuD5dkYoVsFiYzzH8gm19dNQGuZqmhJ28jPXdB2aeKNu9Qn3ocW"
+    },
+    {
+      "time": "2026-05-06T10:45:09",
+      "wallet": "Simple",
+      "mint": "8spyJc4cNgETPqYCVFJiWtoskN1ePK79xsty8BH1pump",
+      "signature": "5TLN9nyxfNgbTe2Npo7h83zbC3N49a3N96J1fqogBJ1pFLu6qvi83rtvCrZkmTm8WvMaCB2aNMfp3DpmaPkSFzG3"
+    },
+    {
+      "time": "2026-05-06T10:45:19",
+      "wallet": "Letterbomb",
+      "mint": "4pS4CUXLWQEXFHJq1vusyDMgcZFzx533q5nhppi3pump",
+      "signature": "4aZM7xVdBoZUM6hPiHpq3L2SeLaiNM8drDuDudRPaTUnNWBnH4nU4LBXNgyHsuiq523gAYyqJCcopfxuFdRAwPNo"
+    },
+    {
+      "time": "2026-05-06T10:45:26",
+      "wallet": "Letterbomb",
+      "mint": "4pS4CUXLWQEXFHJq1vusyDMgcZFzx533q5nhppi3pump",
+      "signature": "4hJUyoYGesJANSt73Bp9tSnHuMFZ1DaWr3hiMGEwcGhyj6rLYxduHmU4V5SkWswnG6LGXJYtWck28wECaaLGDxHw"
+    },
+    {
+      "time": "2026-05-06T10:45:42",
+      "wallet": "Letterbomb",
+      "mint": "4pS4CUXLWQEXFHJq1vusyDMgcZFzx533q5nhppi3pump",
+      "signature": "aJR8Q9z5EeVowgJZYZbA9jDNPBJ6ZZAaEa5ev5fWR9GPJp8J8yAcXPwUQHMmEdL1Y1bcWdSuChQXMy2pLDodETB"
+    },
+    {
+      "time": "2026-05-06T10:45:53",
+      "wallet": "Letterbomb",
+      "mint": "DreLmyeHbjiXk1nF8CCkgKbCY12tdbAmT3jS1pC6pump",
+      "signature": "2tBxB1XrstnJFuAJDjjfijnvJqEpSCAQtCRSXUWtb5kaqHm89v7sVNkoMGF9TQ975J9pa5XmBbPdE7UXjgPtBr9T"
+    },
+    {
+      "time": "2026-05-06T10:45:58",
+      "wallet": "Simple",
+      "mint": "C75mab4iAtQKNwN7HdBCdUn6Pv91gZshZE1gCSHEpump",
+      "signature": "5MT9hBxUWVLrfvDHnEogCUzxsJ4we8wdB4p9LkRZBMEjN9NvgAXaMNG15c527bsWG3wCwth2cgVPjaJzDb8H7uyx"
+    },
+    {
+      "time": "2026-05-06T10:46:42",
+      "wallet": "Letterbomb",
+      "mint": "BHpFYUMmPdro6Nu149HjQJBdCDCTNKarzxVm3eWepump",
+      "signature": "4P44eH8rQxeeFqnjVFVoMbeMJuLLZmVT42dpUQyBW2pEWAYypHtCV5n3iTJr8Uy9UMyoAFHppV1cANkMSZF7ge1T"
+    },
+    {
+      "time": "2026-05-06T10:46:42",
+      "wallet": "Letterbomb",
+      "mint": "BHpFYUMmPdro6Nu149HjQJBdCDCTNKarzxVm3eWepump",
+      "signature": "XgtJztppmcAh9PTEXedDroc4gK7dZvT19W6SMQdw3WLfUfGkKxhH2tydMAt7Gf2xGh3E7NgiGb4w6cztbJLBXVX"
+    },
+    {
+      "time": "2026-05-06T10:46:57",
+      "wallet": "Letterbomb",
+      "mint": "BHpFYUMmPdro6Nu149HjQJBdCDCTNKarzxVm3eWepump",
+      "signature": "2hAkArSFfBrSwLVLpC7SAV7SCnfugTBXTNmdAW9m6fcw5ZBjdk5TmSrHMJDNSV5GJ7BZtkXrcRq5iHHFHUGJAi3q"
+    },
+    {
+      "time": "2026-05-06T10:47:43",
+      "wallet": "Letterbomb",
+      "mint": "8MLoamJDCMEgXGQN9adi8ZaCZUcVdVqu8JivhTNepump",
+      "signature": "3cYn2d8S8E3LC8KYUFhUFKdLY5HuVweVEMGxfNYTzGHUy926AjPkUuAAWXrGx2yJjUP4wQdqvKsZ1y6qbZPJyFa7"
+    },
+    {
+      "time": "2026-05-06T10:48:33",
+      "wallet": "Letterbomb",
+      "mint": "Bi5iwZCdS5ZSSgjHWZg3AL4MGvw8ToAyN8gDT5xQpump",
+      "signature": "3oEYCReg2AUb479CrACtvB77NCKGjRhq8fudif1HBFwCFGFvHCB7Za5LNyWHBYT1v7BpRhivVE34vHBEgBc8aqfw"
+    },
+    {
+      "time": "2026-05-06T10:48:58",
+      "wallet": "Letterbomb",
+      "mint": "DLVWgyDUz2GrTAepKUeKULCvJGND8o9X1Zc2KSvvpump",
+      "signature": "5rQgQLDjRDt8wAmUZUEDvAfdxvvLuLMsbVJGnzX9xUVEnzPrqapzCtRfvU89iTCtkLAHscTbKp3fuogG5PwXovYz"
+    },
+    {
+      "time": "2026-05-06T10:48:59",
+      "wallet": "Letterbomb",
+      "mint": "DLVWgyDUz2GrTAepKUeKULCvJGND8o9X1Zc2KSvvpump",
+      "signature": "5rE16o9rz1HpvtXq1SpktKh65r3icGJ2QCjsMCozzdoyGfFmpcYz7wyZF889aBJ9wFDZYTMeyLB8VuBiixjvw4VA"
+    },
+    {
+      "time": "2026-05-06T10:48:59",
+      "wallet": "Letterbomb",
+      "mint": "DLVWgyDUz2GrTAepKUeKULCvJGND8o9X1Zc2KSvvpump",
+      "signature": "2vKSw1b65WgFbqPMmqq1P45eKxmMS7kzentySbJZxvyW2LZdGcLuu5yQA9Fho8dnXTxuZ4baT2yzs2XyWzgbrffk"
+    },
+    {
+      "time": "2026-05-06T10:48:59",
+      "wallet": "Letterbomb",
+      "mint": "DLVWgyDUz2GrTAepKUeKULCvJGND8o9X1Zc2KSvvpump",
+      "signature": "tpiNXgzwrPCm2RB8urf6jy4Fq4VECG26b8vCvZsPizy7UfuKqeTzRtfX6QQMibWBk4SCrLUcsdLBVWH6fCoQ6JT"
+    },
+    {
+      "time": "2026-05-06T10:48:59",
+      "wallet": "Letterbomb",
+      "mint": "DLVWgyDUz2GrTAepKUeKULCvJGND8o9X1Zc2KSvvpump",
+      "signature": "8mj2UJURGMr9pGvBfu9vXB9fNZeP9KNT25BZbHtcEYxojxofqFEBG1NWYUzQF4F6DCxfnivDk82eCfBeJ1uFDPk"
+    },
+    {
+      "time": "2026-05-06T10:49:33",
+      "wallet": "Letterbomb",
+      "mint": "HGD7bDMAA6xYcWJwbTsEkMiagqHTUwTTYXSKJcHLpump",
+      "signature": "5sfTCQz9bcejWLBA689Som7oZnYnUFmc9qcuWYbijpE4vizV7RUoMrStTN5xRW9yb7d9gAcDzGZB6Dfx62enQA7R"
+    },
+    {
+      "time": "2026-05-06T10:49:33",
+      "wallet": "Letterbomb",
+      "mint": "HGD7bDMAA6xYcWJwbTsEkMiagqHTUwTTYXSKJcHLpump",
+      "signature": "57m9cKgN1G5Q2gRtmDJiRq2WUzyugdaJgL1HL4Zh35oyNbgyBWNGoYxDjgCgZZCiRmUBASTjdUSfnqc9VaeFsC7M"
+    },
+    {
+      "time": "2026-05-06T10:49:34",
+      "wallet": "Letterbomb",
+      "mint": "HGD7bDMAA6xYcWJwbTsEkMiagqHTUwTTYXSKJcHLpump",
+      "signature": "4jVRVAoGbUrKysQZWXjy6cc4ZnPmUAET85agbDsfdm7hCvkiFM7VLi6bpYzUUXXmNx2U54veUvDHNiSiPedibYJz"
+    },
+    {
+      "time": "2026-05-06T10:49:44",
+      "wallet": "Letterbomb",
+      "mint": "HGD7bDMAA6xYcWJwbTsEkMiagqHTUwTTYXSKJcHLpump",
+      "signature": "5CqFqFn5XQWRMuEdTZ6pPWnkUpDnZEgh5RNHHWYaTshiVNVv9MqYQ4H3r7QsYgB9oMu9E3Sf64QhWsw931Nq9k87"
+    },
+    {
+      "time": "2026-05-06T10:49:45",
+      "wallet": "Letterbomb",
+      "mint": "HGD7bDMAA6xYcWJwbTsEkMiagqHTUwTTYXSKJcHLpump",
+      "signature": "5xRrqKqBhL44dhsWK1Np7QtWmQqzqa9Q38kPxz9Uy4qmKQZtnYeitfBgi8iN9e6nxJEJSRTzpNFt3k6iMyGk8MPJ"
+    },
+    {
+      "time": "2026-05-06T10:49:51",
+      "wallet": "Letterbomb",
+      "mint": "HGD7bDMAA6xYcWJwbTsEkMiagqHTUwTTYXSKJcHLpump",
+      "signature": "2Mf7M8s1ECEUqWHsYxrm9n9CkkbRFULntKRaeYk2Y4GBtD9NeQqGFxn8a2nwUPx9opkKvhsEV1ERDKWLS7SdfBkE"
+    },
+    {
+      "time": "2026-05-06T10:52:43",
+      "wallet": "Letterbomb",
+      "mint": "EGvPfukq32qu3yApP7b9DKMj4Wem814ee4oyjAjpump",
+      "signature": "653i8LwGryKC2tygEQj9CxD6b92jb16q6JVtaGPhrYoLUbRBtLfQGGZ95rcLjmVLErK7bwWTP9JjamVqpCSsuB3K"
+    },
+    {
+      "time": "2026-05-06T10:52:43",
+      "wallet": "Letterbomb",
+      "mint": "EGvPfukq32qu3yApP7b9DKMj4Wem814ee4oyjAjpump",
+      "signature": "4cVXW2me4Y91imY2CqePm7WsPq56UBuGDibwfvPwWMwXfpq438UcsUQfcegcma9WoUpEqnfWwWLXHDSJ1BrCpSZc"
+    },
+    {
+      "time": "2026-05-06T10:52:44",
+      "wallet": "Letterbomb",
+      "mint": "EGvPfukq32qu3yApP7b9DKMj4Wem814ee4oyjAjpump",
+      "signature": "Ryqqioi4xS9KNnaMbeoMi6SANgJJPJyyM6LCHozawo3CzSyzVafa8dg2hXezbfwy2ZrsQ2ctY37rpkwWG6EFLXu"
+    },
+    {
+      "time": "2026-05-06T10:53:51",
+      "wallet": "Letterbomb",
+      "mint": "CBTWzvHyag1qzmutyuuWX9DnuFKDhKp2aUoXHGmtpump",
+      "signature": "4joWDwepbPRzL9LdmLbPhDCWboiqeTVr43FKSgwJ8hqUwaYaqPeeut6v2ZWhRwzdtcQe7TkL9tfwa4egmnRV33ww"
+    },
+    {
+      "time": "2026-05-06T10:54:03",
+      "wallet": "Letterbomb",
+      "mint": "4C1NSRV1z5NsWWh1fRj93dVfWeZeGbXtTzDQbnzjpump",
+      "signature": "2nLrNegg8MvPfcaRo2JNdwvfYGhpYLcoboH9d6Thp4TY4M2HUbrMueFwiw6gQpysJ9GP1Dv9FTVfeF1AttZi76es"
+    },
+    {
+      "time": "2026-05-06T10:54:45",
+      "wallet": "Letterbomb",
+      "mint": "4gTqXApHdRGoxbkhgNroQXwi4WUz1cbNWsoVCgkRpump",
+      "signature": "4JAMkuHhBusJgMofvxAUbaXN7fWVpwNoUazyQ8PspFHX84oHKedYLL4KWuzm4qaceEqbcqD9WAzAfHMfvubwVM8X"
+    },
+    {
+      "time": "2026-05-06T10:54:46",
+      "wallet": "Letterbomb",
+      "mint": "4gTqXApHdRGoxbkhgNroQXwi4WUz1cbNWsoVCgkRpump",
+      "signature": "2Mqe7yQbnrGwS9Y6SAq8wdJfF9RLHkXDFWiSusK2DnJkR5F14RJ8DY5oA6uy1mEuJQsMAdwXxishEJu2CtWsoXcy"
+    },
+    {
+      "time": "2026-05-06T10:54:46",
+      "wallet": "Letterbomb",
+      "mint": "4gTqXApHdRGoxbkhgNroQXwi4WUz1cbNWsoVCgkRpump",
+      "signature": "5abjwdiPR2T8wsfAy3QgRVXVJ36DVggMcsVGxu8Q3ai72AxyHA1iJD7JgP6Hzk2fnFPfUD5yVHPkeRuHvSNaJ26q"
+    },
+    {
+      "time": "2026-05-06T10:54:47",
+      "wallet": "Letterbomb",
+      "mint": "4gTqXApHdRGoxbkhgNroQXwi4WUz1cbNWsoVCgkRpump",
+      "signature": "4H72KKm1fWxJvXh4f9m9Mxkh9Y8fdmUnA9xPzrNnHvXNxeV694GpmwNPxmT1cZ9FWvkd33bWJvF5aZWENjeYe3XW"
+    },
+    {
+      "time": "2026-05-06T10:55:37",
+      "wallet": "Letterbomb",
+      "mint": "37VjUJjeS1KHReD7VsoTRig5qCovWkXTURUy6gL6pump",
+      "signature": "2bLBnYWmc3iUfaEQWSRPCacN1LKTQqFTLVbs3S2hPYSSoymf5jPonoVBiVDvu35LXkq18moVMGTWZs3QyhhUvszQ"
+    },
+    {
+      "time": "2026-05-06T10:55:57",
+      "wallet": "Letterbomb",
+      "mint": "37VjUJjeS1KHReD7VsoTRig5qCovWkXTURUy6gL6pump",
+      "signature": "5GGgYQkH6LKtRnGXxoaR1mYtE5yCFsNcgcPNFur7buScPWkwoBHcPiw8MxDyC4oqponibHKVk3SnTX4a6Efn85gz"
+    },
+    {
+      "time": "2026-05-06T10:57:35",
+      "wallet": "Letterbomb",
+      "mint": "DgxLS1W61QotS99iTMALpNi8Vd3cn9cgpxcNVPjjpump",
+      "signature": "3vDWZxSKdFhAF5MVuS25C1cUnb5beY3Msbux4pikmc7dWG3P998a7LupYwFY2tvD6DSzuaqdcAbQJQyi9F1KTxxc"
+    },
+    {
+      "time": "2026-05-06T10:57:58",
+      "wallet": "Letterbomb",
+      "mint": "DgxLS1W61QotS99iTMALpNi8Vd3cn9cgpxcNVPjjpump",
+      "signature": "22hEHFW6ffuXG8RJwGUGt4qqU3vz1JdD8ovCD4yX2ke8PNCi99fHcdxuEEZMou9s4TiF8EeP13Y6zDcWqPnbTToh"
+    },
+    {
+      "time": "2026-05-06T10:58:14",
+      "wallet": "Letterbomb",
+      "mint": "DgxLS1W61QotS99iTMALpNi8Vd3cn9cgpxcNVPjjpump",
+      "signature": "B1KGuCsStWaDiZVPs2HGCAiNYN5ZmKVpJ2ges7Xo2D1v8ipkYrHbtAWyqRj2YG5WBmrqQmSUy1TDSxsfj46abQv"
+    },
+    {
+      "time": "2026-05-06T10:58:14",
+      "wallet": "Letterbomb",
+      "mint": "DgxLS1W61QotS99iTMALpNi8Vd3cn9cgpxcNVPjjpump",
+      "signature": "7M2opPRAWCXWhUzd5Kr3vQEgXjYjA29b3v6rDeQmN236tgJUyQCRF1AGc9fGyAcWzGGBLQFwXPjbsSwMLgrEJBf"
+    },
+    {
+      "time": "2026-05-06T10:58:14",
+      "wallet": "Letterbomb",
+      "mint": "DgxLS1W61QotS99iTMALpNi8Vd3cn9cgpxcNVPjjpump",
+      "signature": "2Y2jkVxMdJHmW38a7CUovf8qN4qgo5DcGHYQ1zx5qCWR8JsUfYvajZuFsYVvpVwWEErctuS3X1kXzi7cnxpC3Tfe"
+    },
+    {
+      "time": "2026-05-06T10:58:14",
+      "wallet": "Letterbomb",
+      "mint": "DgxLS1W61QotS99iTMALpNi8Vd3cn9cgpxcNVPjjpump",
+      "signature": "3YBSY8VSHdxToAgjc5S3qoReNhUCtbzM8iwxK6tgV6Y8V8tAYgGSGWskaw126nhgJveVKZfUQtKUogV5ABvsE338"
+    },
+    {
+      "time": "2026-05-06T10:58:14",
+      "wallet": "Letterbomb",
+      "mint": "DgxLS1W61QotS99iTMALpNi8Vd3cn9cgpxcNVPjjpump",
+      "signature": "4F1AzabRnDvEL4e82J9SBAjAiz1FfRGKpNUqA1jwhVcs12yaboGYWGzZKYVJthKf7uanTfQTW36yRFzSQgsFdNvN"
+    },
+    {
+      "time": "2026-05-06T10:58:24",
+      "wallet": "Letterbomb",
+      "mint": "DgxLS1W61QotS99iTMALpNi8Vd3cn9cgpxcNVPjjpump",
+      "signature": "48jrsAqqE9dKC7VAzdyU6uqTKtYvasWojtVy5anzKARS4dyDmQbWvUiSfWcztEGfnxhmJGVTLYMAC8q9HBsGBa1i"
+    },
+    {
+      "time": "2026-05-06T10:58:24",
+      "wallet": "Letterbomb",
+      "mint": "DgxLS1W61QotS99iTMALpNi8Vd3cn9cgpxcNVPjjpump",
+      "signature": "3gmKY75EgFonyMGTByY4AziyZaU2zqnWUtPNiofKp1iGxLpbaqUqAd1dkcTYJ6WxDe5Dcttu7VZDW555T9FFbJ8V"
+    },
+    {
+      "time": "2026-05-06T10:58:24",
+      "wallet": "Letterbomb",
+      "mint": "DgxLS1W61QotS99iTMALpNi8Vd3cn9cgpxcNVPjjpump",
+      "signature": "S51D9PdyeUWwGXH1Q4GCR1zhofm5mxRJrWiNFKUSqm5z2gccy9NFqRMthz25zG3kgi89Z3RmAMT95sQWuGzP34q"
+    },
+    {
+      "time": "2026-05-06T10:58:24",
+      "wallet": "Letterbomb",
+      "mint": "DgxLS1W61QotS99iTMALpNi8Vd3cn9cgpxcNVPjjpump",
+      "signature": "2BwMFePa4sL99ok4RsdJYfS6CskmW2obHS7nfpVigVHrDQgFZ2AM29vbU93tDb5iuyE3VoP2B83AjuJiweokrqE2"
+    },
+    {
+      "time": "2026-05-06T10:58:24",
+      "wallet": "Letterbomb",
+      "mint": "DgxLS1W61QotS99iTMALpNi8Vd3cn9cgpxcNVPjjpump",
+      "signature": "hDoAe3TKFvJcRHVcyqhza5tMZWNcTwdQmkCdaaooVboPxJMmSL4ysXXQA33TZgLfXtkHBQ7NsTyBuGcQTkbn62K"
+    },
+    {
+      "time": "2026-05-06T10:59:16",
+      "wallet": "Letterbomb",
+      "mint": "8XSQet27wpTwopM5WfVcAYz2xNyTzeaEoY8MKaXNpump",
+      "signature": "5TPpXL9qWRXA9yxBjAoHyMj3V5Zcbevouxhiv9BjMX5UW211sZgNTagA9ZirnjA6rJGgcFV5DjxHn6rdiDo6y23R"
+    },
+    {
+      "time": "2026-05-06T10:59:31",
+      "wallet": "Letterbomb",
+      "mint": "8XSQet27wpTwopM5WfVcAYz2xNyTzeaEoY8MKaXNpump",
+      "signature": "64EhwYgWsL98LR7QVoSzGdQPPAm5qatzRpBMtXLpJmGp6TEqjDiV8F2pWiw9wFbyGBe9Rtu8ngCH1H875KPrkzzG"
+    },
+    {
+      "time": "2026-05-06T10:59:43",
+      "wallet": "Letterbomb",
+      "mint": "8XSQet27wpTwopM5WfVcAYz2xNyTzeaEoY8MKaXNpump",
+      "signature": "XgXvXS7WtHHYaPRrai6VR8FZPrNHg7cQhMTHgp1ry3BygQHYuBqqWre6peubKEnzeeqYP2to8EBuy6crNxTujrf"
+    },
+    {
+      "time": "2026-05-06T11:00:05",
+      "wallet": "Letterbomb",
+      "mint": "8XSQet27wpTwopM5WfVcAYz2xNyTzeaEoY8MKaXNpump",
+      "signature": "P2Qykbwp3GNsQG6ehHQqwn86mSPaLJLgUAMbWfq9HNdgsDfkPDjx9FV7JivGfF2RytcD2CZXEqMnee7N9VKXdU8"
+    },
+    {
+      "time": "2026-05-06T11:00:06",
+      "wallet": "Letterbomb",
+      "mint": "8XSQet27wpTwopM5WfVcAYz2xNyTzeaEoY8MKaXNpump",
+      "signature": "5BjSpGpgvjorstYP3HtEAb168MWb8HPWCn2BbLfH8rTMvrbddDeoHgCXP32LRr1Q4PH47dk1jM8kAE7x4yyDp77x"
+    },
+    {
+      "time": "2026-05-06T11:00:06",
+      "wallet": "Letterbomb",
+      "mint": "8XSQet27wpTwopM5WfVcAYz2xNyTzeaEoY8MKaXNpump",
+      "signature": "2St271UqcyY41qog6UgBQZcnEKgBF4wDZz6TcE4PGbCjy5voi1LBUehqF4D3V344qgtJyqjLXpq7NWwSiamLTQFb"
+    },
+    {
+      "time": "2026-05-06T11:00:06",
+      "wallet": "Letterbomb",
+      "mint": "8XSQet27wpTwopM5WfVcAYz2xNyTzeaEoY8MKaXNpump",
+      "signature": "26g4QysKcxbeNjGZT9LPzP7NkBM6sN5mr1FBryJS2yjxeDsSbz1V2LWe8sJ2iSnUqwrXQxwHGbgDVTueH7LWLve6"
+    },
+    {
+      "time": "2026-05-06T11:00:17",
+      "wallet": "Letterbomb",
+      "mint": "8XSQet27wpTwopM5WfVcAYz2xNyTzeaEoY8MKaXNpump",
+      "signature": "3SjE4n5yXDS34nNtUWECX8oC4kRQ4zz2fpKYwwdjRBE7ye1e5beKidXz9nHBv4ViKH2DiYsdVtEenFdoweRrHQqM"
+    },
+    {
+      "time": "2026-05-06T11:00:17",
+      "wallet": "Letterbomb",
+      "mint": "8XSQet27wpTwopM5WfVcAYz2xNyTzeaEoY8MKaXNpump",
+      "signature": "5PFQAdCheYBf27qMBo6Qr3wPChP2S3chd9fqHG6yJaY7E82fdDeiGAvb8hSG91K1BGZcy2WdsFKD3eZEeawjAd7T"
+    },
+    {
+      "time": "2026-05-06T11:00:17",
+      "wallet": "Letterbomb",
+      "mint": "8XSQet27wpTwopM5WfVcAYz2xNyTzeaEoY8MKaXNpump",
+      "signature": "3VnGXLk5SdYnLmiPz1qECZiP5eH5RPtLLMXtk5RfyssqsxXPftvbyjw9deeMEn8HixBjbYXMTpeKoS7Z1WHR3Pbf"
+    },
+    {
+      "time": "2026-05-06T11:00:40",
+      "wallet": "Letterbomb",
+      "mint": "P9B2FkJVCGBYc19ex1vYAnSTNrx14TbZ4fXGQNmpump",
+      "signature": "4NhLWFE5TBVNTa14wV58yVBGv4zwDtWJL3UbpmemtG8P17gPXhn4vxzhAZX2huauFAggarfQTsVBgdZds5NJs1gz"
+    },
+    {
+      "time": "2026-05-06T11:01:24",
+      "wallet": "Letterbomb",
+      "mint": "4XGJMZ3AhWZGHhDrRqMvNjpEui1KhVmime4Wijq5pump",
+      "signature": "4aMbd4EdsS5hkT3ywpSXU8UUzS6eZwtTYXbLNjgUFyRh896GpYitUZbYsT8NvaQZkVZER984d7UDTacC9kuUvqcW"
+    },
+    {
+      "time": "2026-05-06T11:03:27",
+      "wallet": "Letterbomb",
+      "mint": "88byfJzderLnujAJ85aL64nedxB84krfnP8HNx82pump",
+      "signature": "3oQc1NiNNVduW5wraiDqcpGbY8EBQmYERvyHsgtGbverRFf4hsKQKLqWeN9KKDZ6C2EuCkNsCTjGPJHwb73Mwqbg"
+    },
+    {
+      "time": "2026-05-06T11:03:46",
+      "wallet": "Letterbomb",
+      "mint": "88byfJzderLnujAJ85aL64nedxB84krfnP8HNx82pump",
+      "signature": "3kMCAvAFa6gDFswX6r8fiCfVY3Ycti9X1TyybmNPNtbpx7Be1U6BG84JG58duL6W5KdrqjtzGJ94Ef4u85ha6ChL"
+    },
+    {
+      "time": "2026-05-06T11:04:02",
+      "wallet": "Letterbomb",
+      "mint": "88byfJzderLnujAJ85aL64nedxB84krfnP8HNx82pump",
+      "signature": "4psdPtTdH6o4Ej6VYjufAx7MUwBkjLpxzTm84GvrXq5uoSXG6RFVSnKZ3cdf6MbmMBYFACgSzTB4z9H1Ke2SMXYw"
+    },
+    {
+      "time": "2026-05-06T11:04:02",
+      "wallet": "Letterbomb",
+      "mint": "88byfJzderLnujAJ85aL64nedxB84krfnP8HNx82pump",
+      "signature": "4qQAyyXdj4tPMUPxbh8xdeTRcc6vuwCs3RxpRX1QkXThDeM38DTbm7sLSvd7M3xCZPCxTtJxEXXMA3QEXRALeAYg"
+    },
+    {
+      "time": "2026-05-06T11:04:48",
+      "wallet": "Letterbomb",
+      "mint": "HfMqnccHcGCrWJK36JcJ138EiNrXraXAYgFgK7aupump",
+      "signature": "2QLeFGoWUr2NcecUZsKP348RkDsAg6WHx9saHzY3SduDWiPsAwiQKFysZCntnjeZJpiaAXQoZqU6mwodP9HGBDkS"
+    },
+    {
+      "time": "2026-05-06T11:05:58",
+      "wallet": "Letterbomb",
+      "mint": "EwXPpzqKCeRDzYxfiVDozieBafLxBXbjgVX31pc5pump",
+      "signature": "2naBrymZsJQDDePSnRrYFnzjkQYbdYhvgTLnhRpUWUDWtJFP5XZHV2yhwJCovhrsnFDWMrn35xonqtWQNbk4Q6p1"
+    },
+    {
+      "time": "2026-05-06T11:07:01",
+      "wallet": "Letterbomb",
+      "mint": "GVqXjS8wwwZnysjtQUyeUVte5LfGqLvC77drgSLQpump",
+      "signature": "42J5iTn136JU3dY6jaerVzYk3VPtUNRgcgGWemhXVZ5HKNfs2bkD5G9U4F7fmZdpGT6GZvhH8PtQfYqGGh7U3eMG"
+    },
+    {
+      "time": "2026-05-06T11:07:01",
+      "wallet": "Letterbomb",
+      "mint": "GVqXjS8wwwZnysjtQUyeUVte5LfGqLvC77drgSLQpump",
+      "signature": "56v8NCs667fZ4m8WmnAJ34DoqJ1aE8EuB3brFimrAJw1ijVYqPnYAqrQwduc2T6hNKy6WBe9EuNVPWFfugca2MiV"
+    },
+    {
+      "time": "2026-05-06T11:07:33",
+      "wallet": "Brian",
+      "mint": "FjTjSzPtikyr7woRmtinZjejJhBKsdoJZhQZdeFRpump",
+      "signature": "4HG3VJwquEAZpp4vkZTn9iJL7HvzW2u9dMCfFgvkQaCQCqYuq19CvJTXRVCtq7nRtUXav4hLsWmgnqPDeVuvmvQj"
+    },
+    {
+      "time": "2026-05-06T11:07:55",
+      "wallet": "Letterbomb",
+      "mint": "6U2vMKSYAUWxui4eTyEy4A3v44V7riq6U32YNKrypump",
+      "signature": "3JjHrKUiq2kiXyaHJCGmGrcWesv75ZFvrkR8bb7XG7Tjy6YwBpPQxMWbauUJCSftJSbMX5Dr311CDjQj6WUrnLtF"
+    },
+    {
+      "time": "2026-05-06T11:08:11",
+      "wallet": "Letterbomb",
+      "mint": "6U2vMKSYAUWxui4eTyEy4A3v44V7riq6U32YNKrypump",
+      "signature": "2eMzzRY1toJfrc6UbYjBaphae97BkahvXoAyCCk9MbcvuYJuULuyumGmxRmfrZVbttxb4aQZq9Skp8fWJGiEw6n5"
+    },
+    {
+      "time": "2026-05-06T11:09:19",
+      "wallet": "Letterbomb",
+      "mint": "22QQSnHRirmBqgAfhmiggm8AeDGv9d1K7CdjrKMNpump",
+      "signature": "5x1JMbD6aBh2c571yVNceQ9D8R8SThMjYPhC9TZw1y91SaS36Wa9q7QhTgK2HmTU7QdNNZQtQFoPviaBnzZ5CFUz"
+    },
+    {
+      "time": "2026-05-06T11:10:11",
+      "wallet": "Letterbomb",
+      "mint": "7dUPGEDkqGnkS8tPncK7TCVEAbSTy9F9jUpZzYpZpump",
+      "signature": "5sDgbw2YpUcaN13cTgmMESXdckKAPucGixoLSQdhWMUUCZRUHEVxfifxURjcfRoYS7oTuFHbuGM7Ykr8j26iFUKC"
+    },
+    {
+      "time": "2026-05-06T11:11:49",
+      "wallet": "Letterbomb",
+      "mint": "5z1v9HMwDRyGWMY1S71BAPpss7eLTAAixgATKAZzpump",
+      "signature": "3LbZH56Lvh5PU1LPee8aELretXJZqaxfWNyzGx1aUYAFQUkvRd6Qx4f34xskN6SBfHmaEJw5aNmHFmnKUni1JMAn"
+    },
+    {
+      "time": "2026-05-06T11:12:13",
+      "wallet": "Letterbomb",
+      "mint": "31QUPYjHXZ43hM5FsQikHhEK8GroHnb9kTf2bSRXpump",
+      "signature": "GMPqjb7C3X1EdkxZHH7Cr7dzJHq3stMJqVytQfFu47s4rzzF5HDgpnFpUqHFMnf4EhvHwuaxTT6chPqtD1z1P9K"
+    },
+    {
+      "time": "2026-05-06T11:12:13",
+      "wallet": "Letterbomb",
+      "mint": "31QUPYjHXZ43hM5FsQikHhEK8GroHnb9kTf2bSRXpump",
+      "signature": "6hzZQ7FSGFfewBJaPN7mV6m3nbHPfqd32mgoWqbHGyuFLSYDEotJhczpwV9YPhkhNY2vkHEovb6scU9uTy61dcy"
+    },
+    {
+      "time": "2026-05-06T11:12:13",
+      "wallet": "Letterbomb",
+      "mint": "31QUPYjHXZ43hM5FsQikHhEK8GroHnb9kTf2bSRXpump",
+      "signature": "2cznA4q7QxbfEH2sJJ7mbeCqtN3KopBBVBUAxertP276TwbSSxjoo9cNH9sdByPsSvxU2MjJXapXh5md79MkK8mU"
+    },
+    {
+      "time": "2026-05-06T11:12:48",
+      "wallet": "Letterbomb",
+      "mint": "8gKvWLK3STJ8JQ3rFGmq9fAhWnpgYQxBNFPFc6N3pump",
+      "signature": "2ktREPuB4dsjzhmHJY9GTjVkn5duQpc4z4G4wg769x2tJWyQUWA32rTqBaC8qyMThEEgoFmoRR4ShBB3G3oxWvuL"
+    },
+    {
+      "time": "2026-05-06T11:14:27",
+      "wallet": "Letterbomb",
+      "mint": "GCE4i6uKyq5pNFujGBJSMPXb2Q2vHoJ1MB8yKNiYpump",
+      "signature": "yQQUKS469VfejtpXf7Y26dhgkzFVnuzLw5vi8t7EyDsDkYR1jVVRzAtLQUTY82Mw7giXxDg1mUKAfrrH8dC9WHV"
+    },
+    {
+      "time": "2026-05-06T11:14:59",
+      "wallet": "Letterbomb",
+      "mint": "Hyb5D11BWWHdGbGgXsbVF56ApGQGTGmLqvbmddcYpump",
+      "signature": "3XbEJkNMyneySPqtPSmtd17gvc3FQWLdSyN6qzaX8y8D2RU6TzV9or2SQVZ1sPkYKNZsxtcmnBkYxiXBm7xaoTFU"
+    },
+    {
+      "time": "2026-05-06T11:15:06",
+      "wallet": "Letterbomb",
+      "mint": "Hyb5D11BWWHdGbGgXsbVF56ApGQGTGmLqvbmddcYpump",
+      "signature": "2ZdtiRceQXyjF9RYhLGEaEDtig2ZGLnuiGX4JGYAmoTRfdNPeKfZgZxARBqDPL5B7r7NxaNLSMFYjBg23VCamKje"
+    },
+    {
+      "time": "2026-05-06T11:15:07",
+      "wallet": "Letterbomb",
+      "mint": "Hyb5D11BWWHdGbGgXsbVF56ApGQGTGmLqvbmddcYpump",
+      "signature": "4q9p1w9zutrZAeEJDzcjxetAHMi6FBUbWdP5a4PhtE8MkuK7CfWKpVVyUGNA17NcJvFYRquKJrQbf1pK4joZ9uy2"
+    },
+    {
+      "time": "2026-05-06T11:15:07",
+      "wallet": "Letterbomb",
+      "mint": "Hyb5D11BWWHdGbGgXsbVF56ApGQGTGmLqvbmddcYpump",
+      "signature": "4L3titNcf66yactprFN2vZU5jMUwrx49dKFUAsRPLFxk7jE8MHmW5rUoBqhPvUsLjTgtzjBaKuF9UrRWcYuwSFJq"
+    },
+    {
+      "time": "2026-05-06T11:15:08",
+      "wallet": "Letterbomb",
+      "mint": "Hyb5D11BWWHdGbGgXsbVF56ApGQGTGmLqvbmddcYpump",
+      "signature": "3oZtYUEdrJ8ZVHsR9tVcBzL7954DENkKVdQrPrmiEYX9DSgAexujaDczczCHWUNo9yUq4J1rCkKg3qhaFAjEXVu"
+    },
+    {
+      "time": "2026-05-06T11:15:08",
+      "wallet": "Letterbomb",
+      "mint": "Hyb5D11BWWHdGbGgXsbVF56ApGQGTGmLqvbmddcYpump",
+      "signature": "4vM7wK4FjUGeJKKvvzv2mjYHDmihB5u8vfUBoqNaibiQow1tsEsK4VfXoWxRG7jdprmo42bawQt2nXoqU3xzq1Gu"
+    }
+  ],
+  "skipped_trades": [
+    {
+      "time": "2026-05-06T05:44:14",
+      "mint": "7xkf8oQTNYEqCPRJogdYsdLVwQ7wgej5b3pjQYfgpump",
+      "wallets": [
+        "Theo",
+        "Silver"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T05:49:38",
+      "mint": "7xkf8oQTNYEqCPRJogdYsdLVwQ7wgej5b3pjQYfgpump",
+      "wallets": [
+        "CupseyNew",
+        "dv"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T05:49:59",
+      "mint": "23YKoc3ufzQUgy6X93VSekojxmRzdY3NTWSBbCL8L7h3",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T05:50:00",
+      "mint": "23YKoc3ufzQUgy6X93VSekojxmRzdY3NTWSBbCL8L7h3",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T05:50:03",
+      "mint": "23YKoc3ufzQUgy6X93VSekojxmRzdY3NTWSBbCL8L7h3",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T05:50:03",
+      "mint": "23YKoc3ufzQUgy6X93VSekojxmRzdY3NTWSBbCL8L7h3",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T05:50:14",
+      "mint": "23YKoc3ufzQUgy6X93VSekojxmRzdY3NTWSBbCL8L7h3",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T05:50:14",
+      "mint": "23YKoc3ufzQUgy6X93VSekojxmRzdY3NTWSBbCL8L7h3",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T05:51:02",
+      "mint": "7xkf8oQTNYEqCPRJogdYsdLVwQ7wgej5b3pjQYfgpump",
+      "wallets": [
+        "Silver",
+        "CupseyNew",
+        "dv"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T05:59:26",
+      "mint": "A1AooVjo6zrEtkSTmmJsPRSXvGXgaBoWgzzBfwRApump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:02:31",
+      "mint": "A1AooVjo6zrEtkSTmmJsPRSXvGXgaBoWgzzBfwRApump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:04:36",
+      "mint": "A1AooVjo6zrEtkSTmmJsPRSXvGXgaBoWgzzBfwRApump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:06:47",
+      "mint": "A1AooVjo6zrEtkSTmmJsPRSXvGXgaBoWgzzBfwRApump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:23:34",
+      "mint": "7yGDjW3H9NXo6DGLntjAneNRfjWUWbZWiMu7ANekpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:26:57",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:26:57",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:13",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:13",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:13",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:13",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:13",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:13",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:13",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:13",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:13",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:13",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:23",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:23",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:24",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:24",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:57",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:57",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:57",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:57",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:58",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:58",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:58",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:27:58",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:29:40",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew",
+        "MrFrog"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:30:00",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "MrFrog"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:30:00",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "MrFrog"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:30:01",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew",
+        "MrFrog"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:30:01",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew",
+        "MrFrog"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:30:12",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew",
+        "MrFrog"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:30:13",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew",
+        "MrFrog"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:30:13",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew",
+        "MrFrog"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:30:13",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew",
+        "MrFrog"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:30:13",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew",
+        "MrFrog"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:30:13",
+      "mint": "CbiuYcbz2xrxvZhqgQJ2aNmpZVzStBLLgsGu8qWNpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew",
+        "MrFrog"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:41:39",
+      "mint": "8xEmwtXrjd12pYaZwCGfZwtbdg6UfSNERDGFK6NVpump",
+      "wallets": [
+        "MrFrog",
+        "Brian"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:43:34",
+      "mint": "8xEmwtXrjd12pYaZwCGfZwtbdg6UfSNERDGFK6NVpump",
+      "wallets": [
+        "MrFrog",
+        "Brian"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:47:40",
+      "mint": "Kgt5FXzWMXXyc9hkCZ25QfH5cdRaVkFzye6cB3jpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:47:48",
+      "mint": "Kgt5FXzWMXXyc9hkCZ25QfH5cdRaVkFzye6cB3jpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:47:48",
+      "mint": "Kgt5FXzWMXXyc9hkCZ25QfH5cdRaVkFzye6cB3jpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:47:49",
+      "mint": "Kgt5FXzWMXXyc9hkCZ25QfH5cdRaVkFzye6cB3jpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T06:47:50",
+      "mint": "Kgt5FXzWMXXyc9hkCZ25QfH5cdRaVkFzye6cB3jpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:00:49",
+      "mint": "7Rj3xJbHsBxgt4TD45URvvxZpdvTTPvX8G7GsZSHda8k",
+      "wallets": [
+        "CupseyNew",
+        "Brian"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:01:20",
+      "mint": "7Rj3xJbHsBxgt4TD45URvvxZpdvTTPvX8G7GsZSHda8k",
+      "wallets": [
+        "CupseyNew",
+        "Brian"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:01:37",
+      "mint": "7Rj3xJbHsBxgt4TD45URvvxZpdvTTPvX8G7GsZSHda8k",
+      "wallets": [
+        "CupseyNew",
+        "Brian"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:01:38",
+      "mint": "7Rj3xJbHsBxgt4TD45URvvxZpdvTTPvX8G7GsZSHda8k",
+      "wallets": [
+        "CupseyNew",
+        "Brian"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:01:38",
+      "mint": "7Rj3xJbHsBxgt4TD45URvvxZpdvTTPvX8G7GsZSHda8k",
+      "wallets": [
+        "CupseyNew",
+        "Brian"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:01:39",
+      "mint": "7Rj3xJbHsBxgt4TD45URvvxZpdvTTPvX8G7GsZSHda8k",
+      "wallets": [
+        "CupseyNew",
+        "Brian"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:02:07",
+      "mint": "7Rj3xJbHsBxgt4TD45URvvxZpdvTTPvX8G7GsZSHda8k",
+      "wallets": [
+        "CupseyNew",
+        "Brian"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:02:18",
+      "mint": "7Rj3xJbHsBxgt4TD45URvvxZpdvTTPvX8G7GsZSHda8k",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew",
+        "Brian"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:02:37",
+      "mint": "Kgt5FXzWMXXyc9hkCZ25QfH5cdRaVkFzye6cB3jpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:03:00",
+      "mint": "7Rj3xJbHsBxgt4TD45URvvxZpdvTTPvX8G7GsZSHda8k",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew",
+        "Brian"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:03:16",
+      "mint": "EtRAoQTbsEtcME2z1g7h2VJMjphrAykbG11MprPvpump",
+      "wallets": [
+        "CupseyNew",
+        "MrFrog"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:04:54",
+      "mint": "EtRAoQTbsEtcME2z1g7h2VJMjphrAykbG11MprPvpump",
+      "wallets": [
+        "CupseyNew",
+        "MrFrog"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:17:02",
+      "mint": "GzuoEkMDyQxLS1AFHNdJZ5GMMVqvav9ynbSKcng8pump",
+      "wallets": [
+        "Til",
+        "EthanProsper"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:17:02",
+      "mint": "GzuoEkMDyQxLS1AFHNdJZ5GMMVqvav9ynbSKcng8pump",
+      "wallets": [
+        "Til",
+        "EthanProsper"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:17:14",
+      "mint": "GzuoEkMDyQxLS1AFHNdJZ5GMMVqvav9ynbSKcng8pump",
+      "wallets": [
+        "Til",
+        "EthanProsper"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:17:21",
+      "mint": "GzuoEkMDyQxLS1AFHNdJZ5GMMVqvav9ynbSKcng8pump",
+      "wallets": [
+        "Til",
+        "EthanProsper"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:17:57",
+      "mint": "7euwCgTogTa49vfMs3CMqfMLc3tbDWf2yNUMjgENpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:18:41",
+      "mint": "7euwCgTogTa49vfMs3CMqfMLc3tbDWf2yNUMjgENpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:18:47",
+      "mint": "7euwCgTogTa49vfMs3CMqfMLc3tbDWf2yNUMjgENpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:19:02",
+      "mint": "7euwCgTogTa49vfMs3CMqfMLc3tbDWf2yNUMjgENpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:19:02",
+      "mint": "7euwCgTogTa49vfMs3CMqfMLc3tbDWf2yNUMjgENpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:19:09",
+      "mint": "7euwCgTogTa49vfMs3CMqfMLc3tbDWf2yNUMjgENpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:19:09",
+      "mint": "7euwCgTogTa49vfMs3CMqfMLc3tbDWf2yNUMjgENpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:19:26",
+      "mint": "7euwCgTogTa49vfMs3CMqfMLc3tbDWf2yNUMjgENpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:19:37",
+      "mint": "7euwCgTogTa49vfMs3CMqfMLc3tbDWf2yNUMjgENpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:20:51",
+      "mint": "A8rQqUrP1Gbo4juqqE8KBVF9t3GuHQ2F8e7HQPjUpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:21:07",
+      "mint": "A8rQqUrP1Gbo4juqqE8KBVF9t3GuHQ2F8e7HQPjUpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:21:08",
+      "mint": "A8rQqUrP1Gbo4juqqE8KBVF9t3GuHQ2F8e7HQPjUpump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:21:38",
+      "mint": "5PKk5g4gvn1H3mjZiqZEbwGsaKjCy7qJptSNqap8pump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:21:39",
+      "mint": "5PKk5g4gvn1H3mjZiqZEbwGsaKjCy7qJptSNqap8pump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:21:39",
+      "mint": "5PKk5g4gvn1H3mjZiqZEbwGsaKjCy7qJptSNqap8pump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:21:42",
+      "mint": "5PKk5g4gvn1H3mjZiqZEbwGsaKjCy7qJptSNqap8pump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:21:42",
+      "mint": "5PKk5g4gvn1H3mjZiqZEbwGsaKjCy7qJptSNqap8pump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:21:42",
+      "mint": "5PKk5g4gvn1H3mjZiqZEbwGsaKjCy7qJptSNqap8pump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:22:14",
+      "mint": "5PKk5g4gvn1H3mjZiqZEbwGsaKjCy7qJptSNqap8pump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:22:27",
+      "mint": "5PKk5g4gvn1H3mjZiqZEbwGsaKjCy7qJptSNqap8pump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:42:14",
+      "mint": "6JTapAT53Vwqy25d3i76gVQWfXfnxWNrwRr4xReepump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T07:42:14",
+      "mint": "6JTapAT53Vwqy25d3i76gVQWfXfnxWNrwRr4xReepump",
+      "wallets": [
+        "Cupsey",
+        "CupseyNew"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T10:42:15",
+      "mint": "Cda2H6eP9BpE5Y759yp3FrCv8J6YZtECdVnR6G5kpump",
+      "wallets": [
+        "Simple",
+        "Letterbomb"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T10:42:15",
+      "mint": "Cda2H6eP9BpE5Y759yp3FrCv8J6YZtECdVnR6G5kpump",
+      "wallets": [
+        "Simple",
+        "Letterbomb"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T10:42:15",
+      "mint": "Cda2H6eP9BpE5Y759yp3FrCv8J6YZtECdVnR6G5kpump",
+      "wallets": [
+        "Simple",
+        "Letterbomb"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T10:42:16",
+      "mint": "Cda2H6eP9BpE5Y759yp3FrCv8J6YZtECdVnR6G5kpump",
+      "wallets": [
+        "Simple",
+        "Letterbomb"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T10:42:16",
+      "mint": "Cda2H6eP9BpE5Y759yp3FrCv8J6YZtECdVnR6G5kpump",
+      "wallets": [
+        "Simple",
+        "Letterbomb"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    },
+    {
+      "time": "2026-05-06T10:42:16",
+      "mint": "Cda2H6eP9BpE5Y759yp3FrCv8J6YZtECdVnR6G5kpump",
+      "wallets": [
+        "Simple",
+        "Letterbomb"
+      ],
+      "reason": "max_positions",
+      "detail": "8/8"
+    }
+  ]
+}
